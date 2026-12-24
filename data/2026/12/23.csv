@@ -756,6 +756,12 @@ Baroda BNP Paribas Mutual Fund
 151747;Baroda BNP Paribas Value Fund;Regular Plan;Growth Option;INF251K01SA1;;14.0570;23-Dec-2026
 151754;Baroda BNP Paribas Value Fund;Regular Plan;IDCW Option;INF251K01SB9;INF251K01SC7;12.8167;23-Dec-2026
 
+DSP Mutual Fund
+148595;DSP Value Fund;Direct Plan;Growth;INF740KA1PP3;;25.8530;23-Dec-2026
+148596;DSP Value Fund;Direct Plan;IDCW;INF740KA1PQ1;INF740KA1PR9;19.5820;23-Dec-2026
+148594;DSP Value Fund;Regular Plan;Growth;INF740KA1PM0;;24.6610;23-Dec-2026
+148597;DSP Value Fund;Regular Plan;IDCW;INF740KA1PN8;INF740KA1PO6;17.2360;23-Dec-2026
+
 Franklin Templeton Mutual Fund
 118494;Templeton India Value Fund;Direct Plan;Growth;INF090I01GY2;;799.6922;23-Dec-2026
 118493;Templeton India Value Fund;Direct Plan;IDCW;INF090I01GW6;INF090I01GX4;108.4676;23-Dec-2026
@@ -978,6 +984,10 @@ Aditya Birla Sun Life Mutual Fund
 119590;Aditya Birla Sun Life Consumption Fund;Direct Plan;IDCW-Payout;INF209K01Q63;;48.31;23-Dec-2026
 103110;Aditya Birla Sun Life Consumption Fund;Regular Plan;IDCW-Re-investment;INF209K01439;INF209K01CR7;37.54;23-Dec-2026
 103111;Aditya Birla Sun Life Consumption Fund;Regular Plan;GROWTH;INF209K01447;;216.38;23-Dec-2026
+120539;Aditya Birla Sun Life Digital India Fund;Direct Plan;GROWTH;INF209K01VF2;;185.93;23-Dec-2026
+103168;Aditya Birla Sun Life Digital India Fund;Regular Plan;GROWTH;INF209K01140;;162.83;23-Dec-2026
+120538;Aditya Birla Sun Life Digital India Fund;Direct Plan;IDCW Payout;INF209K01P49;INF209K01VE5;51.86;23-Dec-2026
+103167;Aditya Birla Sun Life Digital India Fund;Regular Plan;IDCW Payout;INF209K01132;INF209K01CD7;37.58;23-Dec-2026
 148640;Aditya Birla Sun Life ESG Integration Strategy Fund;Direct Plan;IDCW;INF209KB1U84;INF209KB1U92;16.50;23-Dec-2026
 148637;Aditya Birla Sun Life ESG Integration Strategy Fund;Direct Plan;GROWTH;INF209KB1U76;;20.31;23-Dec-2026
 148636;Aditya Birla Sun Life ESG Integration Strategy Fund;Regular Plan;IDCW;INF209KB1U50;INF209KB1U68;15.21;23-Dec-2026
@@ -1324,6 +1334,10 @@ Kotak Mahindra Mutual Fund
 152911;Kotak MNC Fund;Direct Plan;IDCW Option;INF174KA1TH7;INF174KA1TI5;13.009;23-Dec-2026
 152913;Kotak MNC Fund;Regular Plan;Growth;INF174KA1TJ3;;12.615;23-Dec-2026
 152912;Kotak MNC Fund;Regular Plan;IDCW Option;INF174KA1TK1;INF174KA1TL9;12.615;23-Dec-2026
+147727;Kotak Pioneer Fund;Direct Plan;Growth;INF174KA1EZ1;;40.45;23-Dec-2026
+147724;Kotak Pioneer Fund;Regular Plan;Growth;INF174KA1EW8;;36.252;23-Dec-2026
+147728;Kotak Pioneer Fund;Regular Plan;Reinvestment of Income Distribution cum capital withdrawal option;INF174KA1EU2;INF174KA1EV0;36.268;23-Dec-2026
+147725;Kotak Pioneer Fund;Direct Plan;Reinvestment of Income Distribution cum capital withdrawal option;INF174KA1EX6;INF174KA1EY4;40.445;23-Dec-2026
 151881;Kotak Quant Fund;Direct Plan;Growth;INF174KA1OL0;;15.222;23-Dec-2026
 151880;Kotak Quant Fund;Direct Plan;IDCW;INF174KA1OM8;INF174KA1ON6;15.222;23-Dec-2026
 151878;Kotak Quant Fund;Regular Plan;Growth;INF174KA1OI6;;15.002;23-Dec-2026
@@ -5000,6 +5014,14 @@ Open Ended Schemes ( Other Scheme - FoF Overseas )
 
 
 Aditya Birla Sun Life Mutual Fund
+132141;Aditya Birla Sun Life Global Emerging Opportunities Fund;Direct Plan;IDCW;INF084M01EC8;INF084M01ED6;27.0727;23-Dec-2026
+132140;Aditya Birla Sun Life Global Emerging Opportunities Fund;Direct Plan;GROWTH;INF084M01EB0;;30.6097;23-Dec-2026
+132139;Aditya Birla Sun Life Global Emerging Opportunities Fund;Regular Plan;IDCW Re-investment;INF084M01AU8;INF084M01AV6;29.0202;23-Dec-2026
+132138;Aditya Birla Sun Life Global Emerging Opportunities Fund;Regular Plan;GROWTH;INF084M01AT0;;29.0154;23-Dec-2026
+132009;Aditya Birla Sun Life Global Excellence Equity Fund Of Fund;Direct Plan;GROWTH;INF084M01EH7;;44.1429;23-Dec-2026
+132005;Aditya Birla Sun Life Global Excellence Equity Fund Of Fund;Regular Plan;GROWTH;INF084M01AZ7;;41.1502;23-Dec-2026
+132010;Aditya Birla Sun Life Global Excellence Equity Fund Of Fund;;;INF084M01EI5;INF084M01EJ3;44.1654;23-Dec-2026
+132003;Aditya Birla Sun Life Global Excellence Equity Fund Of Fund;Regular Plan;IDCW Re-investment;INF084M01BA8;INF084M01BB6;41.1758;23-Dec-2026
 152140;Aditya Birla Sun Life US Treasury 1-3 Year Bond ETFs Passive FOF;Direct Plan;GROWTH;INF209KB16W7;;12.6089;23-Dec-2026
 152139;Aditya Birla Sun Life US Treasury 1-3 Year Bond ETFs Passive FOF;Direct Plan;IDCW;INF209KB17W5;INF209KB18W3;12.6089;23-Dec-2026
 152142;Aditya Birla Sun Life US Treasury 1-3 Year Bond ETFs Passive FOF;Regular Plan;GROWTH;INF209KB13W4;;12.5908;23-Dec-2026
@@ -5067,6 +5089,10 @@ Franklin Templeton Mutual Fund
 116633;Franklin U. S. Opportunities Equity Active Fund of Funds;Regular Plan;Growth;INF090I01EW1;;86.1919;23-Dec-2026
 116632;Franklin U. S. Opportunities Equity Active Fund of Funds;Regular Plan;IDCW;INF090I01EV3;INF090I01EU5;83.8238;23-Dec-2026
 
+HDFC Mutual Fund
+149180;HDFC Developed World Overseas Equity Passive FOF;;;INF179KC1BO4;;20.395;23-Dec-2026
+149181;HDFC Developed World Overseas Equity Passive FOF;;;INF179KC1BP1;;19.913;23-Dec-2026
+
 ICICI Prudential Mutual Fund
 123654;ICICI Prudential Global Stable Equity Fund (FOF);Direct Plan;Growth;INF109KA1CE0;;36.86;23-Dec-2026
 123652;ICICI Prudential Global Stable Equity Fund (FOF);Direct Plan;IDCW;INF109KA1CG5;INF109KA1CF7;36.86;23-Dec-2026
@@ -5111,6 +5137,12 @@ SBI Mutual Fund
 148762;SBI US Specific Equity Active FoF;Regular Plan;Growth;INF200KA1T96;;22.1430;23-Dec-2026
 148759;SBI US Specific Equity Active FoF;Regular Plan;IDCW;INF200KA1U02;INF200KA1U10;22.1423;23-Dec-2026
 
+Sundaram Mutual Fund
+119602;Sundaram Global Brand Theme-Equity Active FOF;Direct Plan;GROWTH;INF903J01OB6;;45.9591;23-Dec-2026
+119601;Sundaram Global Brand Theme-Equity Active FOF;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);INF903J01NZ7;INF903J01OA8;35.8583;23-Dec-2026
+106370;Sundaram Global Brand Theme-Equity Active FOF;Regular Plan;GROWTH;INF903J01EX1;;41.4152;23-Dec-2026
+106369;Sundaram Global Brand Theme-Equity Active FOF;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);INF903J01EY9;INF903J01EZ6;31.1248;23-Dec-2026
+
 Open Ended Schemes ( Other Scheme - FoF Domestic )
 
 
@@ -5135,6 +5167,10 @@ Aditya Birla Sun Life Mutual Fund
 131898;Aditya Birla Sun Life Income Plus Arbitrage Active FOF;Direct Plan;GROWTH;INF084M01DP2;;42.7295;23-Dec-2026
 131895;Aditya Birla Sun Life Income Plus Arbitrage Active FOF;Regular Plan;IDCW;INF084M01AI3;INF084M01AJ1;25.2437;23-Dec-2026
 131896;Aditya Birla Sun Life Income Plus Arbitrage Active FOF;Regular Plan;GROWTH;INF084M01AH5;;40.2525;23-Dec-2026
+131865;Aditya Birla Sun Life Multi Asset Omni FoF;Direct Plan;GROWTH;INF084M01DM9;;41.0711;23-Dec-2026
+131864;Aditya Birla Sun Life Multi Asset Omni FoF;Regular Plan;GROWTH;INF084M01AE2;;76.7629;23-Dec-2026
+131866;Aditya Birla Sun Life Multi Asset Omni FoF;Direct Plan;IDCW;INF084M01DN7;INF084M01DO5;36.4127;23-Dec-2026
+131863;Aditya Birla Sun Life Multi Asset Omni FoF;Regular Plan;IDCW;INF084M01AF9;INF084M01AG7;65.7667;23-Dec-2026
 150688;Aditya Birla Sun Life Multi-Asset Passive FOF;Direct Plan;GROWTH;INF209KB15M0;;17.8816;23-Dec-2026
 150689;Aditya Birla Sun Life Multi-Asset Passive FOF;Direct Plan;IDCW;INF209KB16M8;INF209KB17M6;17.8824;23-Dec-2026
 150690;Aditya Birla Sun Life Multi-Asset Passive FOF;Regular Plan;GROWTH;INF209KB12M7;;17.6401;23-Dec-2026
@@ -10925,6 +10961,10 @@ Kotak Mahindra Mutual Fund
 106442;Kotak Global Emerging Market Overseas Equity Active FOF;Regular Plan;Payout of Income Distribution cum capital withdrawal option;INF174K01DX9;INF174K01DW1;31.675;23-Dec-2026
 119778;Kotak Global Emerging Market Overseas Equity Active FOF;Direct Plan;Payout of Income Distribution cum capital withdrawal option;INF174K01LX2;INF174K01LY0;34.781;23-Dec-2026
 106441;Kotak Global Emerging Market Overseas Equity Active FOF;Regular Plan;Growth;INF174K01DV3;;31.673;23-Dec-2026
+149058;Kotak Global Innovation Overseas Equity Active FOF;Regular Plan;IDCW Option;INF174KA1HE9;INF174KA1HF6;13.0935;23-Dec-2026
+149056;Kotak Global Innovation Overseas Equity Active FOF;Regular Plan;Growth;INF174KA1HD1;;13.0931;23-Dec-2026
+149060;Kotak Global Innovation Overseas Equity Active FOF;Direct Plan;IDCW Option;INF174KA1HH2;INF174KA1HI0;13.9475;23-Dec-2026
+149059;Kotak Global Innovation Overseas Equity Active FOF;Direct Plan;Growth;INF174KA1HG4;;13.9497;23-Dec-2026
 148646;Kotak International REIT Overseas Equity Active FOF;Direct Plan;Growth;INF174KA1FO2;;11.0531;23-Dec-2026
 148649;Kotak International REIT Overseas Equity Active FOF;Direct Plan;Payout of Income Distribution cum capital withdrawal option;INF174KA1FN4;INF174KA1FP9;11.053;23-Dec-2026
 148645;Kotak International REIT Overseas Equity Active FOF;Regular Plan;Growth;INF174KA1FL8;;10.4882;23-Dec-2026
