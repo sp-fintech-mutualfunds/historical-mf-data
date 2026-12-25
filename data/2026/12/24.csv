@@ -5141,6 +5141,10 @@ DSP Mutual Fund
 130491;DSP Income Plus Arbitrage Omni FoF;Direct Plan;IDCW;INF740K01Z68;INF740K01Z76;18.6965;24-Dec-2026
 130492;DSP Income Plus Arbitrage Omni FoF;Regular Plan;Growth;INF740K01Z27;;22.6438;24-Dec-2026
 130490;DSP Income Plus Arbitrage Omni FoF;Regular Plan;IDCW;INF740K01Z35;INF740K01Z43;16.7286;24-Dec-2026
+154167;DSP Multi Asset Omni Fund of Funds;Direct Plan;Growth;INF740KA1YE9;;10.4167;24-Dec-2026
+154166;DSP Multi Asset Omni Fund of Funds;Direct Plan;IDCW;INF740KA1YF6;INF740KA1YG4;10.4167;24-Dec-2026
+154165;DSP Multi Asset Omni Fund of Funds;Regular Plan;Growth;INF740KA1YB5;;10.3519;24-Dec-2026
+154168;DSP Multi Asset Omni Fund of Funds;Regular Plan;IDCW;INF740KA1YC3;INF740KA1YD1;10.3519;24-Dec-2026
 153487;DSP Silver ETF Fund of Fund;Direct Plan;Growth;INF740KA1VZ0;;15.2309;24-Dec-2026
 153489;DSP Silver ETF Fund of Fund;Direct Plan;IDCW;INF740KA1WA1;INF740KA1WB9;15.2309;24-Dec-2026
 153486;DSP Silver ETF Fund of Fund;Regular Plan;Growth;INF740KA1VW7;;15.1265;24-Dec-2026
@@ -5213,6 +5217,9 @@ HDFC Mutual Fund
 150737;HDFC Silver ETF Fund of Fund;Direct Plan;Growth Option;INF179KC1DU7;;24.3847;24-Dec-2026
 
 ICICI Prudential Mutual Fund
+120700;ICICI Prudential Aggressive Hybrid Active FOF;Direct Plan;Growth;INF109K01X40;;253.4393;24-Dec-2026
+102135;ICICI Prudential Aggressive Hybrid Active FOF;Regular Plan;Growth;INF109K01852;;233.5052;24-Dec-2026
+102136;ICICI Prudential Aggressive Hybrid Active FOF - Dividend Option;Regular Plan;IDCW;INF109K01FR2;INF109K01860;181.0104;24-Dec-2026
 143904;ICICI Prudential BHARAT 22 FOF;Regular Plan;Cumulative;INF109KC1FW3;;34.0018;24-Dec-2026
 143903;ICICI Prudential BHARAT 22 FOF;Direct Plan;Cumulative;INF109KC1FX1;;34.0152;24-Dec-2026
 149331;ICICI Prudential BSE 500 ETF FOF;Direct Plan;Growth;INF109KC1V91;;16.3389;24-Dec-2026
@@ -5223,6 +5230,20 @@ ICICI Prudential Mutual Fund
 120703;ICICI Prudential Diversified Debt Strategy Active FOF;Direct Plan;IDCW;INF109K01X57;INF109K01X65;44.2636;24-Dec-2026
 102141;ICICI Prudential Diversified Debt Strategy Active FOF;Regular Plan;Growth;INF109K01878;;48.1897;24-Dec-2026
 102143;ICICI Prudential Diversified Debt Strategy Active FOF - Dividend option;Regular Plan;IDCW;INF109K01FS0;INF109K01886;42.0338;24-Dec-2026
+154266;ICICI Prudential Diversified Equity All Cap Active FOF;Direct Plan;Growth;INF109K1A468;;10.7830;24-Dec-2026
+154265;ICICI Prudential Diversified Equity All Cap Active FOF;Regular Plan;Growth;INF109K1A450;;10.6991;24-Dec-2026
+148035;ICICI Prudential Diversified Equity All Cap Omni FOF;Direct Plan;Growth;INF109KC1I49;;33.9404;24-Dec-2026
+148036;ICICI Prudential Diversified Equity All Cap Omni FOF;Direct Plan;IDCW;INF109KC1I64;INF109KC1I56;26.4327;24-Dec-2026
+148033;ICICI Prudential Diversified Equity All Cap Omni FOF;Regular Plan;Growth;INF109KC1I15;;32.3426;24-Dec-2026
+148034;ICICI Prudential Diversified Equity All Cap Omni FOF;Regular Plan;IDCW;INF109KC1I31;INF109KC1I23;25.0064;24-Dec-2026
+120679;ICICI Prudential Dynamic Asset Allocation Active FOF;Direct Plan;Growth;INF109K01X16;;141.7564;24-Dec-2026
+120680;ICICI Prudential Dynamic Asset Allocation Active FOF;Direct Plan;IDCW;INF109K01W90;INF109K01X08;111.1649;24-Dec-2026
+102137;ICICI Prudential Dynamic Asset Allocation Active FOF;Regular Plan;Growth;INF109K01837;;126.4657;24-Dec-2026
+102138;ICICI Prudential Dynamic Asset Allocation Active FOF- Dividend;Regular Plan;IDCW;INF109K01FJ9;INF109K01845;97.1880;24-Dec-2026
+147648;ICICI Prudential Global Advantage Fund (FOF);Direct Plan;Growth;INF109KC1F34;;22.3207;24-Dec-2026
+147645;ICICI Prudential Global Advantage Fund (FOF);Direct Plan;IDCW;INF109KC1F42;;22.3206;24-Dec-2026
+147647;ICICI Prudential Global Advantage Fund (FOF);Regular Plan;Growth;INF109KC1F00;;21.2486;24-Dec-2026
+147646;ICICI Prudential Global Advantage Fund (FOF);Regular Plan;IDCW;INF109KC1F18;;21.2479;24-Dec-2026
 120685;ICICI Prudential Gold ETF FOF;Direct Plan;Growth;INF109K01U92;;39.8379;24-Dec-2026
 120686;ICICI Prudential Gold ETF FOF;Direct Plan;IDCW;INF109K01U76;INF109K01U84;39.8416;24-Dec-2026
 115833;ICICI Prudential Gold ETF FOF;Regular Plan;Growth;INF109K01TK8;;38.2949;24-Dec-2026
@@ -5235,6 +5256,8 @@ ICICI Prudential Mutual Fund
 120242;ICICI Prudential Multi Sector Passive FOF;Direct Plan;Growth;INF109K01W58;;184.1193;24-Dec-2026
 102133;ICICI Prudential Multi Sector Passive FOF;Regular Plan;Growth;INF109K01795;;175.4153;24-Dec-2026
 102134;ICICI Prudential Multi Sector Passive FOF-Dividend Option;Regular Plan;IDCW;INF109K01DW7;INF109K01803;136.6706;24-Dec-2026
+154449;ICICI Prudential Multi-Asset Active FOF;Direct Plan;Growth;INF109K1A559;;9.9559;24-Dec-2026
+154450;ICICI Prudential Multi-Asset Active FOF;Regular Plan;Growth;INF109K1A542;;9.9080;24-Dec-2026
 148822;ICICI Prudential Nifty 100 Low Volatility 30 ETF FOF;Direct Plan;Growth;INF109KC1P81;;18.7472;24-Dec-2026
 148823;ICICI Prudential Nifty 100 Low Volatility 30 ETF FOF;Direct Plan;IDCW;INF109KC1Q07;INF109KC1P99;18.7472;24-Dec-2026
 148821;ICICI Prudential Nifty 100 Low Volatility 30 ETF FOF;Regular Plan;Growth;INF109KC1P57;;18.2826;24-Dec-2026
@@ -10668,6 +10691,9 @@ Open Ended Schemes ( Exchange Traded Funds (ETFs) - Gold ETF )
 360 ONE Mutual Fund
 153357;360 ONE Gold ETF;Direct Plan;GROWTH Option;INF579M01BB5;;122.0218;24-Dec-2026
 
+Angel One Mutual Fund
+153826;ANGEL ONE GOLD ETF;Direct Plan;;INF1J2R01114;;11.6723;24-Dec-2026
+
 Axis Mutual Fund
 113434;Axis Gold ETF;;;INF846K01W80;;103.8829;24-Dec-2026
 
@@ -10706,6 +10732,9 @@ Open Ended Schemes ( Exchange Traded Funds (ETFs) - Silver ETF )
 
 360 ONE Mutual Fund
 153415;360 ONE Silver ETF;Direct Plan;GROWTH Option;INF579M01BC3;;145.1317;24-Dec-2026
+
+Angel One Mutual Fund
+154205;ANGEL ONE SILVER ETF;Direct Plan;;INF1J2R01171;;5.6995;24-Dec-2026
 
 Axis Mutual Fund
 150610;Axis Silver ETF;;;INF846K011K1;;147.4292;24-Dec-2026
@@ -10873,6 +10902,10 @@ Axis Mutual Fund
 149846;Axis Multi Factor Passive FoF;Direct Plan;IDCW Option;INF846K012G7;INF846K013G5;15.3723;24-Dec-2026
 149844;Axis Multi Factor Passive FoF;Regular Plan;Growth Option;INF846K014G3;;15.1249;24-Dec-2026
 149845;Axis Multi Factor Passive FoF;Regular Plan;IDCW Option;INF846K015G0;INF846K016G8;15.1258;24-Dec-2026
+153960;Axis Multi-Asset Omni FoF;Direct Plan;Growth Option;INF846KA1366;;10.8658;24-Dec-2026
+153961;Axis Multi-Asset Omni FoF;Direct Plan;IDCW Option;INF846KA1374;INF846KA1382;10.8658;24-Dec-2026
+153963;Axis Multi-Asset Omni FoF;Regular Plan;Growth Option;INF846KA1333;;10.7367;24-Dec-2026
+153962;Axis Multi-Asset Omni FoF;Regular Plan;IDCW Option;INF846KA1341;INF846KA1358;10.7367;24-Dec-2026
 150618;Axis Silver Fund of Fund;Regular Plan;IDCW Option;INF846K019J6;INF846K010K3;24.8690;24-Dec-2026
 150617;Axis Silver Fund of Fund;Regular Plan;Growth Option;INF846K018J8;;24.8699;24-Dec-2026
 150616;Axis Silver Fund of Fund;Direct Plan;IDCW Option;INF846K016J2;INF846K017J0;25.4214;24-Dec-2026
