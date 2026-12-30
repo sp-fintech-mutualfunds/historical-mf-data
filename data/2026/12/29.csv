@@ -1328,6 +1328,10 @@ Kotak Mahindra Mutual Fund
 152911;Kotak MNC Fund;Direct Plan;IDCW Option;INF174KA1TH7;INF174KA1TI5;12.813;29-Dec-2026
 152913;Kotak MNC Fund;Regular Plan;Growth;INF174KA1TJ3;;12.422;29-Dec-2026
 152912;Kotak MNC Fund;Regular Plan;IDCW Option;INF174KA1TK1;INF174KA1TL9;12.422;29-Dec-2026
+147727;Kotak Pioneer Fund;Direct Plan;Growth;INF174KA1EZ1;;40.248;29-Dec-2026
+147724;Kotak Pioneer Fund;Regular Plan;Growth;INF174KA1EW8;;36.063;29-Dec-2026
+147728;Kotak Pioneer Fund;Regular Plan;Reinvestment of Income Distribution cum capital withdrawal option;INF174KA1EU2;INF174KA1EV0;36.08;29-Dec-2026
+147725;Kotak Pioneer Fund;Direct Plan;Reinvestment of Income Distribution cum capital withdrawal option;INF174KA1EX6;INF174KA1EY4;40.243;29-Dec-2026
 151881;Kotak Quant Fund;Direct Plan;Growth;INF174KA1OL0;;15.072;29-Dec-2026
 151880;Kotak Quant Fund;Direct Plan;IDCW;INF174KA1OM8;INF174KA1ON6;15.072;29-Dec-2026
 151878;Kotak Quant Fund;Regular Plan;Growth;INF174KA1OI6;;14.852;29-Dec-2026
@@ -5034,6 +5038,10 @@ DSP Mutual Fund
 112126;DSP Global Clean Energy Overseas Equity Omni FoF;Regular Plan;Growth;INF740K01284;;25.3186;29-Dec-2026
 112127;DSP Global Clean Energy Overseas Equity Omni FoF;Regular Plan;IDCW;INF740K01292;INF740K01300;17.6043;29-Dec-2026
 119275;DSP Global Clean Energy Overseas Equity Omni FoF;Direct Plan;Growth;INF740K01PC5;;26.8710;29-Dec-2026
+149816;DSP Global Innovation Overseas Equity Omni FoF;Direct Plan;Growth;INF740KA1QP1;;20.6732;29-Dec-2026
+149815;DSP Global Innovation Overseas Equity Omni FoF;Direct Plan;IDCW;INF740KA1QQ9;INF740KA1QR7;20.6732;29-Dec-2026
+149817;DSP Global Innovation Overseas Equity Omni FoF;Regular Plan;Growth;INF740KA1QM8;;19.7826;29-Dec-2026
+149814;DSP Global Innovation Overseas Equity Omni FoF;Regular Plan;IDCW;INF740KA1QN6;INF740KA1QO4;19.7826;29-Dec-2026
 152528;DSP US Specific Debt Passive FoF;Direct Plan;Growth;INF740KA1UJ6;;12.1870;29-Dec-2026
 152529;DSP US Specific Debt Passive FoF;Direct Plan;IDCW;INF740KA1UK4;INF740KA1UL2;12.1870;29-Dec-2026
 152527;DSP US Specific Debt Passive FoF;Regular Plan;Growth;INF740KA1UG2;;12.1701;29-Dec-2026
@@ -5071,6 +5079,10 @@ Franklin Templeton Mutual Fund
 116633;Franklin U. S. Opportunities Equity Active Fund of Funds;Regular Plan;Growth;INF090I01EW1;;86.4286;29-Dec-2026
 116632;Franklin U. S. Opportunities Equity Active Fund of Funds;Regular Plan;IDCW;INF090I01EV3;INF090I01EU5;84.0540;29-Dec-2026
 
+HDFC Mutual Fund
+149180;HDFC Developed World Overseas Equity Passive FOF;;;INF179KC1BO4;;20.728;29-Dec-2026
+149181;HDFC Developed World Overseas Equity Passive FOF;;;INF179KC1BP1;;20.237;29-Dec-2026
+
 ICICI Prudential Mutual Fund
 123654;ICICI Prudential Global Stable Equity Fund (FOF);Direct Plan;Growth;INF109KA1CE0;;37.33;29-Dec-2026
 123652;ICICI Prudential Global Stable Equity Fund (FOF);Direct Plan;IDCW;INF109KA1CG5;INF109KA1CF7;37.33;29-Dec-2026
@@ -5106,6 +5118,12 @@ SBI Mutual Fund
 148761;SBI US Specific Equity Active FoF;Direct Plan;IDCW;INF200KA1U36;INF200KA1U44;23.1752;29-Dec-2026
 148762;SBI US Specific Equity Active FoF;Regular Plan;Growth;INF200KA1T96;;22.2298;29-Dec-2026
 148759;SBI US Specific Equity Active FoF;Regular Plan;IDCW;INF200KA1U02;INF200KA1U10;22.2291;29-Dec-2026
+
+Sundaram Mutual Fund
+119602;Sundaram Global Brand Theme-Equity Active FOF;Direct Plan;GROWTH;INF903J01OB6;;46.4142;29-Dec-2026
+119601;Sundaram Global Brand Theme-Equity Active FOF;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);INF903J01NZ7;INF903J01OA8;36.2134;29-Dec-2026
+106370;Sundaram Global Brand Theme-Equity Active FOF;Regular Plan;GROWTH;INF903J01EX1;;41.8189;29-Dec-2026
+106369;Sundaram Global Brand Theme-Equity Active FOF;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);INF903J01EY9;INF903J01EZ6;31.4281;29-Dec-2026
 
 Open Ended Schemes ( Other Scheme - FoF Domestic )
 
@@ -10948,6 +10966,10 @@ Kotak Mahindra Mutual Fund
 106442;Kotak Global Emerging Market Overseas Equity Active FOF;Regular Plan;Payout of Income Distribution cum capital withdrawal option;INF174K01DX9;INF174K01DW1;32.18;29-Dec-2026
 119778;Kotak Global Emerging Market Overseas Equity Active FOF;Direct Plan;Payout of Income Distribution cum capital withdrawal option;INF174K01LX2;INF174K01LY0;35.338;29-Dec-2026
 106441;Kotak Global Emerging Market Overseas Equity Active FOF;Regular Plan;Growth;INF174K01DV3;;32.177;29-Dec-2026
+149058;Kotak Global Innovation Overseas Equity Active FOF;Regular Plan;IDCW Option;INF174KA1HE9;INF174KA1HF6;13.1775;29-Dec-2026
+149056;Kotak Global Innovation Overseas Equity Active FOF;Regular Plan;Growth;INF174KA1HD1;;13.1772;29-Dec-2026
+149060;Kotak Global Innovation Overseas Equity Active FOF;Direct Plan;IDCW Option;INF174KA1HH2;INF174KA1HI0;14.0395;29-Dec-2026
+149059;Kotak Global Innovation Overseas Equity Active FOF;Direct Plan;Growth;INF174KA1HG4;;14.0417;29-Dec-2026
 148646;Kotak International REIT Overseas Equity Active FOF;Direct Plan;Growth;INF174KA1FO2;;11.2746;29-Dec-2026
 148649;Kotak International REIT Overseas Equity Active FOF;Direct Plan;Payout of Income Distribution cum capital withdrawal option;INF174KA1FN4;INF174KA1FP9;11.2745;29-Dec-2026
 148645;Kotak International REIT Overseas Equity Active FOF;Regular Plan;Growth;INF174KA1FL8;;10.697;29-Dec-2026
