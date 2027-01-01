@@ -369,6 +369,12 @@ quant Mutual Fund
 120825;Quant Large & Mid Cap Fund;Direct Plan;IDCW Option;INF966L01622;INF966L01630;62.9754;31-Dec-2026
 104514;Quant Large & Mid Cap Fund;Regular Plan;IDCW Option;INF966L01325;INF966L01333;74.1055;31-Dec-2026
 
+SBI Mutual Fund
+119720;SBI LARGE & MIDCAP FUND;Direct Plan;IDCW;INF200K01UH9;INF200K01UI7;362.0783;31-Dec-2026
+101530;SBI LARGE & MIDCAP FUND;Regular Plan;IDCW;INF200K01289;INF200K01297;285.9221;31-Dec-2026
+119721;SBI LARGE & MIDCAP FUND;Direct Plan;Growth;INF200K01UJ5;;694.6752;31-Dec-2026
+103024;SBI LARGE & MIDCAP FUND;Regular Plan;Growth;INF200K01305;;632.8703;31-Dec-2026
+
 Sundaram Mutual Fund
 119565;Sundaram Large and Midcap Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);INF903J01PP3;INF903J01PQ1;32.6774;31-Dec-2026
 119566;Sundaram Large and Midcap Fund;Direct Plan;GROWTH;INF903J01PR9;;101.7248;31-Dec-2026
@@ -673,11 +679,23 @@ Union Mutual Fund
 Open Ended Schemes ( Equity Scheme - Dividend Yield Fund )
 
 
+Aditya Birla Sun Life Mutual Fund
+119507;Aditya Birla Sun Life Dividend Yield Fund;Direct Plan;GROWTH;INF209K01WA1;;484.25;31-Dec-2026
+101738;Aditya Birla Sun Life Dividend Yield Fund;Regular Plan;GROWTH;INF209K01405;;435.63;31-Dec-2026
+119506;Aditya Birla Sun Life Dividend Yield Fund;Direct Plan;IDCW Payout;INF209K01Q55;INF209K01WB9;43.12;31-Dec-2026
+101737;Aditya Birla Sun Life Dividend Yield Fund;Regular Plan;IDCW;INF209K01397;INF209K01CP1;23.48;31-Dec-2026
+
 Baroda BNP Paribas Mutual Fund
 152810;Baroda BNP Paribas Dividend Yield Fund;Direct Plan;Growth Option;INF251K01TV5;;10.2496;31-Dec-2026
 152809;Baroda BNP Paribas Dividend Yield Fund;Direct Plan;IDCW Option;INF251K01TW3;INF251K01TX1;10.2496;31-Dec-2026
 152807;Baroda BNP Paribas Dividend Yield Fund;Regular Plan;Growth Option;INF251K01TS1;;9.9100;31-Dec-2026
 152808;Baroda BNP Paribas Dividend Yield Fund;Regular Plan;IDCW Option;INF251K01TT9;INF251K01TU7;9.9100;31-Dec-2026
+
+Franklin Templeton Mutual Fund
+118527;Franklin India Dividend Yield Fund;Direct Plan;Growth;INF090I01IT8;;146.2376;31-Dec-2026
+118526;Franklin India Dividend Yield Fund;Direct Plan;IDCW;INF090I01IR2;INF090I01IS0;24.8786;31-Dec-2026
+103679;Franklin India Dividend Yield Fund;Regular Plan;IDCW;INF090I01932;INF090I01940;21.8141;31-Dec-2026
+103678;Franklin India Dividend Yield Fund;Regular Plan;Growth;INF090I01957;;132.0412;31-Dec-2026
 
 HDFC Mutual Fund
 148609;HDFC DIVIDEND YIELD FUND;Direct Plan;Growth Option;INF179KC1AO6;;27.433;31-Dec-2026
@@ -821,6 +839,12 @@ Motilal Oswal Mutual Fund
 154338;Motilal Oswal Contra Fund;Regular Plan;Growth;INF247L01GZ9;;11.2538;31-Dec-2026
 154336;Motilal Oswal Contra Fund;Direct Plan;Payout/Reinvestment;INF247L01GX4;INF247L01GY2;11.3664;31-Dec-2026
 
+SBI Mutual Fund
+119835;SBI CONTRA FUND;Direct Plan;Growth;INF200K01RA0;;418.7459;31-Dec-2026
+119724;SBI CONTRA FUND;Direct Plan;IDCW;INF200K01QY2;INF200K01QZ9;88.3736;31-Dec-2026
+100915;SBI CONTRA FUND;Regular Plan;IDCW;INF200K01347;INF200K01354;65.7499;31-Dec-2026
+102414;SBI CONTRA FUND;Regular Plan;Growth;INF200K01362;;379.1686;31-Dec-2026
+
 Open Ended Schemes ( Equity Scheme - Focused Fund )
 
 
@@ -908,6 +932,12 @@ quant Mutual Fund
 120835;Quant Focused Fund;Direct Plan;IDCW Option;INF966L01838;INF966L01846;58.4143;31-Dec-2026
 109274;Quant Focused Fund;Regular Plan;IDCW Option;INF966L01358;INF966L01366;65.5816;31-Dec-2026
 
+SBI Mutual Fund
+119834;SBI FOCUSED FUND;Direct Plan;IDCW;INF200K01RH5;INF200K01RI3;112.4183;31-Dec-2026
+119727;SBI FOCUSED FUND;Direct Plan;Growth;INF200K01RJ1;;461.3162;31-Dec-2026
+102765;SBI FOCUSED FUND;Regular Plan;IDCW;INF200K01388;INF200K01396;74.3245;31-Dec-2026
+102756;SBI FOCUSED FUND;Regular Plan;Growth;INF200K01370;;406.3475;31-Dec-2026
+
 Sundaram Mutual Fund
 149533;Sundaram Focused Fund (Formerly Known as Principal Focused Multicap Fund);Direct Plan;GROWTH;INF173K01EK6;;189.4408;31-Dec-2026
 149534;Sundaram Focused Fund (Formerly Known as Principal Focused Multicap Fund);Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);INF173K01EM2;INF173K01EL4;44.3972;31-Dec-2026
@@ -936,6 +966,10 @@ Aditya Birla Sun Life Mutual Fund
 125597;Aditya Birla Sun Life Banking and Financial Services Fund;Direct Plan;GROWTH;INF209K014W1;;72.85;31-Dec-2026
 125596;Aditya Birla Sun Life Banking and Financial Services Fund;Regular Plan;IDCW-Re-investment;INF209K010W9;INF209K012W5;23.44;31-Dec-2026
 125595;Aditya Birla Sun Life Banking and Financial Services Fund;Regular Plan;GROWTH;INF209K011W7;;64.09;31-Dec-2026
+149295;Aditya Birla Sun Life Business Cycle Fund;Direct Plan;GROWTH;INF209KB14D2;;17.60;31-Dec-2026
+149297;Aditya Birla Sun Life Business Cycle Fund;Direct Plan;IDCW Payout;INF209KB15D9;;14.32;31-Dec-2026
+149294;Aditya Birla Sun Life Business Cycle Fund;Regular Plan;IDCW Payout;INF209KB13D4;;13.44;31-Dec-2026
+149296;Aditya Birla Sun Life Business Cycle Fund;Regular Plan;GROWTH;INF209KB12D6;;16.53;31-Dec-2026
 153124;Aditya Birla Sun Life Conglomerate Fund;Direct Plan;GROWTH;INF209KC1373;;10.52;31-Dec-2026
 153125;Aditya Birla Sun Life Conglomerate Fund;Direct Plan;IDCW Payout;INF209KC1381;;10.53;31-Dec-2026
 153127;Aditya Birla Sun Life Conglomerate Fund;Regular Plan;GROWTH;INF209KC1399;;10.23;31-Dec-2026
@@ -944,6 +978,10 @@ Aditya Birla Sun Life Mutual Fund
 119590;Aditya Birla Sun Life Consumption Fund;Direct Plan;IDCW-Payout;INF209K01Q63;;47.88;31-Dec-2026
 103110;Aditya Birla Sun Life Consumption Fund;Regular Plan;IDCW-Re-investment;INF209K01439;INF209K01CR7;37.20;31-Dec-2026
 103111;Aditya Birla Sun Life Consumption Fund;Regular Plan;GROWTH;INF209K01447;;214.41;31-Dec-2026
+120539;Aditya Birla Sun Life Digital India Fund;Direct Plan;GROWTH;INF209K01VF2;;181.95;31-Dec-2026
+103168;Aditya Birla Sun Life Digital India Fund;Regular Plan;GROWTH;INF209K01140;;159.31;31-Dec-2026
+120538;Aditya Birla Sun Life Digital India Fund;Direct Plan;IDCW Payout;INF209K01P49;INF209K01VE5;50.75;31-Dec-2026
+103167;Aditya Birla Sun Life Digital India Fund;Regular Plan;IDCW Payout;INF209K01132;INF209K01CD7;36.76;31-Dec-2026
 148640;Aditya Birla Sun Life ESG Integration Strategy Fund;Direct Plan;IDCW;INF209KB1U84;INF209KB1U92;16.45;31-Dec-2026
 148637;Aditya Birla Sun Life ESG Integration Strategy Fund;Direct Plan;GROWTH;INF209KB1U76;;20.26;31-Dec-2026
 148636;Aditya Birla Sun Life ESG Integration Strategy Fund;Regular Plan;IDCW;INF209KB1U50;INF209KB1U68;15.16;31-Dec-2026
@@ -952,10 +990,18 @@ Aditya Birla Sun Life Mutual Fund
 103475;Aditya Birla Sun Life Infrastructure Fund;Regular Plan;IDCW;INF209K01470;INF209K01CT3;27.82;31-Dec-2026
 119514;Aditya Birla Sun Life Infrastructure Fund;Direct Plan;GROWTH;INF209K01WH6;;121.86;31-Dec-2026
 103476;Aditya Birla Sun Life Infrastructure Fund;Regular Plan;GROWTH;INF209K01504;;109.08;31-Dec-2026
+119516;Aditya Birla Sun Life International Equity Fund;Direct Plan;IDCW;INF209K01Q89;INF209K01WT1;48.7113;31-Dec-2026
+119517;Aditya Birla Sun Life International Equity Fund;Direct Plan;GROWTH;INF209K01WS3;;52.2905;31-Dec-2026
+106873;Aditya Birla Sun Life International Equity Fund;Regular Plan;GROWTH;INF209K01520;;48.0935;31-Dec-2026
+106872;Aditya Birla Sun Life International Equity Fund;Regular Plan;IDCW;INF209K01512;INF209K01CV9;20.4950;31-Dec-2026
 133514;Aditya Birla Sun Life Manufacturing Equity Fund;Direct Plan;IDCW;INF209KA1YL8;INF209KA1YM6;24.18;31-Dec-2026
 133516;Aditya Birla Sun Life Manufacturing Equity Fund;Direct Plan;GROWTH;INF209KA1YK0;;43.96;31-Dec-2026
 133515;Aditya Birla Sun Life Manufacturing Equity Fund;Regular Plan;IDCW;INF209KA1YI4;INF209KA1YJ2;21.81;31-Dec-2026
 133513;Aditya Birla Sun Life Manufacturing Equity Fund;Regular Plan;GROWTH;INF209KA1YH6;;39.42;31-Dec-2026
+119647;Aditya Birla Sun Life MNC Fund;Direct Plan;IDCW;INF209K01Q06;INF209K01VU1;416.54;31-Dec-2026
+119646;Aditya Birla Sun Life MNC Fund;Direct Plan;GROWTH;INF209K01VT3;;1398.94;31-Dec-2026
+100064;Aditya Birla Sun Life MNC Fund;Regular Plan;GROWTH;INF209K01322;;1244.88;31-Dec-2026
+100063;Aditya Birla Sun Life MNC Fund;Regular Plan;IDCW;INF209K01314;INF209K01CL0;200.20;31-Dec-2026
 147410;Aditya Birla Sun Life Pharma and Healthcare Fund;Direct Plan;IDCW;INF209KB1O33;INF209KB1O41;28.98;31-Dec-2026
 147409;Aditya Birla Sun Life Pharma and Healthcare Fund;Direct Plan;GROWTH;INF209KB1O25;;44.57;31-Dec-2026
 147408;Aditya Birla Sun Life Pharma and Healthcare Fund;Regular Plan;IDCW;INF209KB1O09;INF209KB1O17;26.30;31-Dec-2026
@@ -1058,8 +1104,16 @@ Edelweiss Mutual Fund
 142388;Edelweiss Recently Listed IPO Fund;Direct Plan;Growth;INF754K01ML4;;38.5151;31-Dec-2026
 142384;Edelweiss Recently Listed IPO Fund;Regular Plan;IDCW;INF754K01MI0;INF754K01MJ8;35.3193;31-Dec-2026
 142383;Edelweiss Recently Listed IPO Fund;Regular Plan;Growth;INF754K01MH2;;35.3213;31-Dec-2026
+152437;Edelweiss Technology Fund;Direct Plan;Growth;INF754K01SK3;;13.28;31-Dec-2026
+152438;Edelweiss Technology Fund;Direct Plan;IDCW;INF754K01SL1;INF754K01SM9;13.28;31-Dec-2026
+152439;Edelweiss Technology Fund;Regular Plan;Growth;INF754K01SG1;;12.6612;31-Dec-2026
+152440;Edelweiss Technology Fund;Regular Plan;IDCW;INF754K01SH9;INF754K01SI7;12.6612;31-Dec-2026
 
 Franklin Templeton Mutual Fund
+118559;Franklin Asian Equity Fund;Direct Plan;Growth;INF090I01IZ5;;45.8529;31-Dec-2026
+118558;Franklin Asian Equity Fund;Direct Plan;IDCW;INF090I01IX0;INF090I01IY8;20.9954;31-Dec-2026
+106979;Franklin Asian Equity Fund;Regular Plan;Growth;INF090I01AB3;;41.3614;31-Dec-2026
+106978;Franklin Asian Equity Fund;Regular Plan;IDCW;INF090I01999;INF090I01AA5;19.5233;31-Dec-2026
 118557;Franklin Build India Fund;Direct Plan;Growth;INF090I01JF5;;161.3005;31-Dec-2026
 118556;Franklin Build India Fund;Direct Plan;IDCW;INF090I01JD0;INF090I01JE8;43.7283;31-Dec-2026
 112093;Franklin Build India Fund;Regular Plan;IDCW;INF090I01AC1;INF090I01AD9;35.8679;31-Dec-2026
@@ -1068,6 +1122,14 @@ Franklin Templeton Mutual Fund
 153944;Franklin India Multi-Factor Fund;Direct Plan;IDCW;INF090I01YS7;INF090I01YR9;9.7705;31-Dec-2026
 153943;Franklin India Multi-Factor Fund;Regular Plan;Growth;INF090I01YN8;;9.5996;31-Dec-2026
 153941;Franklin India Multi-Factor Fund;Regular Plan;IDCW;INF090I01YP3;INF090I01YO6;9.5996;31-Dec-2026
+118539;Franklin India Opportunities Fund;Direct Plan;Growth;INF090I01GC8;;290.1909;31-Dec-2026
+118538;Franklin India Opportunities Fund;Direct Plan;IDCW;INF090I01GD6;INF090I01GE4;39.2006;31-Dec-2026
+103151;Franklin India Opportunities Fund;Regular Plan;Growth;INF090I01841;;258.4691;31-Dec-2026
+100524;Franklin India Opportunities Fund;Regular Plan;IDCW;INF090I01858;INF090I01866;34.4812;31-Dec-2026
+118537;Franklin India Technology Fund;Direct Plan;Growth;INF090I01FE6;;538.0985;31-Dec-2026
+118536;Franklin India Technology Fund;Direct Plan;IDCW;INF090I01FF3;INF090I01FG1;43.3567;31-Dec-2026
+100521;Franklin India Technology Fund;Regular Plan;IDCW;INF090I01759;INF090I01767;38.7363;31-Dec-2026
+100522;Franklin India Technology Fund;Regular Plan;Growth;INF090I01742;;481.6376;31-Dec-2026
 
 HDFC Mutual Fund
 148987;HDFC Banking & Financial Services Fund;Regular Plan;Growth Option;INF179KC1BJ4;;18.479;31-Dec-2026
@@ -1122,6 +1184,14 @@ ICICI Prudential Mutual Fund
 146949;ICICI Prudential Bharat Consumption Fund;Direct Plan;IDCW;INF109KC1YF9;;15.86;31-Dec-2026
 146950;ICICI Prudential Bharat Consumption Fund;Regular Plan;Growth;INF109KC1YA0;;25.30;31-Dec-2026
 146952;ICICI Prudential Bharat Consumption Fund;Regular Plan;IDCW;INF109KC1YC6;;13.92;31-Dec-2026
+148651;ICICI Prudential Business Cycle Fund;Direct Plan;Growth;INF109KC1P24;;26.82;31-Dec-2026
+148652;ICICI Prudential Business Cycle Fund;Direct Plan;IDCW;INF109KC1P40;INF109KC1P32;19.53;31-Dec-2026
+148653;ICICI Prudential Business Cycle Fund;Regular Plan;Growth;INF109KC1O90;;25.07;31-Dec-2026
+148654;ICICI Prudential Business Cycle Fund;Regular Plan;IDCW;INF109KC1P16;INF109KC1P08;17.92;31-Dec-2026
+147662;ICICI Prudential Commodities Fund;Direct Plan;Growth;INF109KC1F91;;46.96;31-Dec-2026
+147664;ICICI Prudential Commodities Fund;Direct Plan;IDCW;INF109KC1G09;;31.13;31-Dec-2026
+147661;ICICI Prudential Commodities Fund;Regular Plan;Growth;INF109KC1F67;;42.89;31-Dec-2026
+147663;ICICI Prudential Commodities Fund;Regular Plan;IDCW;INF109KC1F75;;27.57;31-Dec-2026
 153867;ICICI Prudential Conglomerate Fund;Direct Plan;Growth;INF109K1A427;;10.08;31-Dec-2026
 153866;ICICI Prudential Conglomerate Fund;Direct Plan;IDCW;INF109K1A443;INF109K1A435;10.08;31-Dec-2026
 153865;ICICI Prudential Conglomerate Fund;Regular Plan;Growth;INF109K1A393;;9.95;31-Dec-2026
@@ -1166,6 +1236,10 @@ ICICI Prudential Mutual Fund
 145075;ICICI Prudential Manufacturing Fund;Direct Plan;Cumulative;INF109KC1LJ8;;41.20;31-Dec-2026
 145076;ICICI Prudential Manufacturing Fund;Direct Plan;IDCW;INF109KC1LK6;;24.52;31-Dec-2026
 145078;ICICI Prudential Manufacturing Fund;Regular Plan;IDCW;INF109KC1LH2;;21.59;31-Dec-2026
+147346;ICICI Prudential MNC Fund;Direct Plan;Growth;INF109KC1D93;;32.78;31-Dec-2026
+147347;ICICI Prudential MNC Fund;Direct Plan;IDCW;INF109KC1E01;;19.66;31-Dec-2026
+147345;ICICI Prudential MNC Fund;Regular Plan;Growth;INF109KC1D69;;29.85;31-Dec-2026
+147348;ICICI Prudential MNC Fund;Regular Plan;IDCW;INF109KC1D77;;17.22;31-Dec-2026
 150539;ICICI PRUDENTIAL PSU EQUITY FUND;Direct Plan;Growth;INF109KC12I5;;22.98;31-Dec-2026
 150541;ICICI PRUDENTIAL PSU EQUITY FUND;Direct Plan;IDCW;INF109KC13I3;INF109KC14I1;19.49;31-Dec-2026
 150538;ICICI PRUDENTIAL PSU EQUITY FUND;Regular Plan;Growth;INF109KC19H2;;21.70;31-Dec-2026
@@ -1182,10 +1256,18 @@ ICICI Prudential Mutual Fund
 153182;ICICI Prudential Rural Opportunities Fund;Direct Plan;IDCW;INF109KC14Z5;INF109KC13Z7;11.13;31-Dec-2026
 153181;ICICI Prudential Rural Opportunities Fund;Regular Plan;Growth;INF109KC19Y7;;10.89;31-Dec-2026
 153183;ICICI Prudential Rural Opportunities Fund;Regular Plan;IDCW;INF109KC11Z1;INF109KC10Z3;10.89;31-Dec-2026
+120594;ICICI Prudential Technology Fund;Direct Plan;Growth;INF109K01Z48;;207.07;31-Dec-2026
+120595;ICICI Prudential Technology Fund;Direct Plan;IDCW;INF109K01Z22;INF109K01Z30;120.31;31-Dec-2026
+100363;ICICI Prudential Technology Fund;Regular Plan;Growth;INF109K01506;;184.33;31-Dec-2026
+115294;ICICI Prudential Technology Fund;Regular Plan;IDCW;INF109K01FO9;INF109K01514;51.47;31-Dec-2026
 150685;ICICI PRUDENTIAL TRANSPORTATION AND LOGISTICS FUND;Direct Plan;Growth;INF109KC12K1;;23.74;31-Dec-2026
 150687;ICICI PRUDENTIAL TRANSPORTATION AND LOGISTICS FUND;Direct Plan;IDCW;INF109KC13K9;INF109KC14K7;20.25;31-Dec-2026
 150684;ICICI PRUDENTIAL TRANSPORTATION AND LOGISTICS FUND;Regular Plan;Growth;INF109KC19J8;;22.58;31-Dec-2026
 150686;ICICI PRUDENTIAL TRANSPORTATION AND LOGISTICS FUND;Regular Plan;IDCW;INF109KC10K5;INF109KC11K3;19.15;31-Dec-2026
+120186;ICICI Prudential US Bluechip Equity Fund;Direct Plan;Growth;INF109K01Z71;;89.9;31-Dec-2026
+120185;ICICI Prudential US Bluechip Equity Fund;Direct Plan;IDCW;INF109K01Z55;INF109K01Z63;89.9;31-Dec-2026
+117620;ICICI Prudential US Bluechip Equity Fund;Regular Plan;Growth;INF109K01E35;;79.58;31-Dec-2026
+117619;ICICI Prudential US Bluechip Equity Fund;Regular Plan;IDCW;INF109K01E43;INF109K01E50;79.58;31-Dec-2026
 
 ITI Mutual Fund
 149321;ITI Banking and Financial Services Fund;Direct Plan;Growth Option;INF00XX01BU6;;18.0548;31-Dec-2026
@@ -1262,6 +1344,10 @@ Kotak Mahindra Mutual Fund
 152704;Kotak Special Opportunities Fund;Direct Plan;IDCW;INF174KA1SG1;;11.204;31-Dec-2026
 152703;Kotak Special Opportunities Fund;Regular Plan;Growth;INF174KA1SC0;;10.828;31-Dec-2026
 152700;Kotak Special Opportunities Fund;Regular Plan;IDCW;INF174KA1SD8;INF174KA1SE6;10.828;31-Dec-2026
+152462;Kotak Technology Fund;Direct Plan;Growth;INF174KA1QZ5;;11.327;31-Dec-2026
+152463;Kotak Technology Fund;Direct Plan;IDCW;INF174KA1RA6;INF174KA1RB4;11.326;31-Dec-2026
+152460;Kotak Technology Fund;Regular Plan;Growth;INF174KA1QW2;;10.871;31-Dec-2026
+152461;Kotak Technology Fund;Regular Plan;IDCW;INF174KA1QX0;INF174KA1QY8;10.872;31-Dec-2026
 153117;Kotak Transportation & Logistics Fund;Direct Plan;IDCW-PAYOUT & REINVESTMENT;INF174KA1TT2;INF174KA1TU0;12.504;31-Dec-2026
 153118;Kotak Transportation & Logistics Fund;Direct Plan;Growth;INF174KA1TS4;;12.504;31-Dec-2026
 153116;Kotak Transportation & Logistics Fund;Regular Plan;Growth;INF174KA1TV8;;12.111;31-Dec-2026
@@ -1456,10 +1542,18 @@ SBI Mutual Fund
 119733;SBI PSU FUND;Direct Plan;IDCW;INF200K01UW8;INF200K01UX6;37.9576;31-Dec-2026
 112923;SBI PSU FUND;Regular Plan;IDCW;INF200K01BD8;INF200K01BE6;34.0238;31-Dec-2026
 113099;SBI PSU FUND;Regular Plan;Growth;INF200K01BC0;;34.0277;31-Dec-2026
+154177;SBI Quality Fund;Direct Plan;Growth;INF200KB1AG6;;11.0086;31-Dec-2026
+154178;SBI Quality Fund;Direct Plan;IDCW;INF200KB1AH4;INF200KB1AI2;11.0086;31-Dec-2026
+154175;SBI Quality Fund;Regular Plan;Growth;INF200KB1AD3;;10.9017;31-Dec-2026
+154176;SBI Quality Fund;Regular Plan;IDCW;INF200KB1AE1;INF200KB1AF8;10.9017;31-Dec-2026
 153154;SBI Quant Fund;Direct Plan;Growth;INF200KB1506;;9.5731;31-Dec-2026
 153151;SBI Quant Fund;Direct Plan;IDCW;INF200KB1514;INF200KB1522;9.5729;31-Dec-2026
 153153;SBI Quant Fund;Regular Plan;Growth;INF200KB1472;;9.3606;31-Dec-2026
 153152;SBI Quant Fund;Regular Plan;IDCW;INF200KB1480;INF200KB1498;9.3606;31-Dec-2026
+120578;SBI TECHNOLOGY OPPORTUNITIES FUND;Direct Plan;Growth;INF200K01RV6;;239.3345;31-Dec-2026
+119731;SBI TECHNOLOGY OPPORTUNITIES FUND;Direct Plan;IDCW;INF200K01RT0;INF200K01RU8;169.9915;31-Dec-2026
+120577;SBI TECHNOLOGY OPPORTUNITIES FUND;Regular Plan;Growth;INF200K01VS4;;207.1748;31-Dec-2026
+100643;SBI TECHNOLOGY OPPORTUNITIES FUND;Regular Plan;IDCW;INF200K01420;INF200K01438;124.7577;31-Dec-2026
 
 Shriram Mutual Fund
 153076;Shriram Multi Sector Rotation Fund;Direct Plan;Growth;INF680P01455;;8.3599;31-Dec-2026
@@ -3100,11 +3194,23 @@ Aditya Birla Sun Life Mutual Fund
 151309;Aditya Birla Sun Life Multi Asset Allocation Fund;Regular Plan;GROWTH;INF209KB12R6;;17.0272;31-Dec-2026
 151310;Aditya Birla Sun Life Multi Asset Allocation Fund;Regular Plan;IDCW;INF209KB13R4;INF209KB14R2;14.3372;31-Dec-2026
 
+Bandhan Mutual Fund
+152324;BANDHAN MULTI ASSET ALLOCATION FUND;Direct Plan;Growth;INF194KB1HM7;;14.3399;31-Dec-2026
+152323;BANDHAN MULTI ASSET ALLOCATION FUND;Direct Plan;IDCW;INF194KB1HN5;INF194KB1HO3;13.4497;31-Dec-2026
+152326;BANDHAN MULTI ASSET ALLOCATION FUND;Regular Plan;Growth;INF194KB1HJ3;;13.7289;31-Dec-2026
+152325;BANDHAN MULTI ASSET ALLOCATION FUND;Regular Plan;IDCW;INF194KB1HK1;INF194KB1HL9;12.8772;31-Dec-2026
+
 Bank of India Mutual Fund
 152396;Bank of India Multi Asset Allocation Fund;Direct Plan;Growth;INF761K01FZ3;;12.5705;31-Dec-2026
 152399;Bank of India Multi Asset Allocation Fund;Direct Plan;IDCW;INF761K01GA4;INF761K01GB2;12.5637;31-Dec-2026
 152398;Bank of India Multi Asset Allocation Fund;Regular Plan;Growth;INF761K01FW0;;12.2007;31-Dec-2026
 152395;Bank of India Multi Asset Allocation Fund;Regular Plan;IDCW;INF761K01FX8;INF761K01FY6;12.2018;31-Dec-2026
+
+Capitalmind Mutual Fund
+154232;Capitalmind Multi Asset Allocation Fund;Direct Plan;Growth;INF226401059;;9.7267;31-Dec-2026
+154212;Capitalmind Multi Asset Allocation Fund;Direct Plan;IDCW;INF226401067;INF226401075;9.7267;31-Dec-2026
+154231;Capitalmind Multi Asset Allocation Fund;Regular Plan;Growth;INF226401083;;9.6125;31-Dec-2026
+154213;Capitalmind Multi Asset Allocation Fund;Regular Plan;IDCW;INF226401091;INF226401109;9.6125;31-Dec-2026
 
 Edelweiss Mutual Fund
 151792;Edelweiss Multi Asset Allocation Fund;Direct Plan;Growth;INF754K01RS8;;12.8646;31-Dec-2026
@@ -3136,6 +3242,12 @@ PGIM India Mutual Fund
 153988;PGIM India Multi Asset Allocation Fund;Regular Plan;Regular Growth;INF663L013A7;;10.32;31-Dec-2026
 153989;PGIM India Multi Asset Allocation Fund;Regular Plan;Regular IDCW;INF663L014A5;INF663L015A2;10.32;31-Dec-2026
 
+quant Mutual Fund
+120820;Quant Multi Asset Allocation Fund;Direct Plan;IDCW Option;INF966L01564;INF966L01572;155.8819;31-Dec-2026
+101071;Quant Multi Asset Allocation Fund;Regular Plan;IDCW Option;INF966L01184;INF966L01192;142.0836;31-Dec-2026
+101072;Quant Multi Asset Allocation Fund;Regular Plan;Growth Option;INF966L01200;;154.9966;31-Dec-2026
+120821;Quant Multi Asset Allocation Fund;Direct Plan;Growth Option;INF966L01580;;169.1446;31-Dec-2026
+
 Quantum Mutual Fund
 152474;Quantum Multi Asset Allocation Fund;Direct Plan;Growth Option;INF082J01457;;12.25;31-Dec-2026
 152475;Quantum Multi Asset Allocation Fund;Regular Plan;Growth Option;INF082J01465;;11.71;31-Dec-2026
@@ -3149,6 +3261,14 @@ SBI Mutual Fund
 103408;SBI MULTI ASSET ALLOCATION FUND;Regular Plan;Growth;INF200K01800;;65.5752;31-Dec-2026
 103400;SBI MULTI ASSET ALLOCATION FUND;Regular Plan;IDCW;INF200K01818;INF200K01826;29.3226;31-Dec-2026
 103401;SBI MULTI ASSET ALLOCATION FUND;Regular Plan;IDCW;INF200K01834;INF200K01842;29.2940;31-Dec-2026
+
+Tata Mutual Fund
+148049;Tata Multi Asset Allocation Fund;Direct Plan;Dividend Payout Option;INF277K011Z7;;27.4594;31-Dec-2026
+148052;Tata Multi Asset Allocation Fund;Direct Plan;Dividend Reinvestment Option;;INF277K010Z9;27.4594;31-Dec-2026
+148053;Tata Multi Asset Allocation Fund;Direct Plan;Growth Option;INF277K019Y3;;27.4594;31-Dec-2026
+148054;Tata Multi Asset Allocation Fund;Regular Plan;Dividend Payout Option;INF277K014Z1;;24.5828;31-Dec-2026
+148051;Tata Multi Asset Allocation Fund;Regular Plan;Dividend Reinvestment Option;;INF277K013Z3;24.5828;31-Dec-2026
+148050;Tata Multi Asset Allocation Fund;Regular Plan;Growth Option;INF277K012Z5;;24.5828;31-Dec-2026
 
 The Wealth Company Mutual Fund
 153999;The Wealth Company Multi Asset Allocation Fund;Direct Plan;Growth;INF2F0001347;;10.7636;31-Dec-2026
@@ -3592,6 +3712,8 @@ LIC Mutual Fund
 101271;LIC MF Children's Fund;Regular Plan;Growth;INF767K01048;;34.2599;31-Dec-2026
 
 SBI Mutual Fund
+148490;SBI Children's Fund - Investment Plan;Direct Plan;Growth;INF200KA1R07;;53.4786;31-Dec-2026
+148489;SBI Children's Fund - Investment Plan;Regular Plan;Growth;INF200KA1Q99;;49.5359;31-Dec-2026
 119719;SBI CHILDREN'S FUND - SAVINGS PLAN;Direct Plan;Growth;INF200K01QR6;;132.0353;31-Dec-2026
 101169;SBI CHILDREN'S FUND - SAVINGS PLAN;Regular Plan;Growth;INF200K01776;;120.4703;31-Dec-2026
 
@@ -3868,6 +3990,10 @@ Edelweiss Mutual Fund
 153128;Edelweiss CRISIL IBX AAA Financial Services Bond - Jan 2028 Index Fund;Direct Plan;IDCW;INF754K01TQ8;INF754K01TR6;11.037;31-Dec-2026
 153130;Edelweiss CRISIL IBX AAA Financial Services Bond - Jan 2028 Index Fund;Regular Plan;Growth;INF754K01TT2;;11.498;31-Dec-2026
 153129;Edelweiss CRISIL IBX AAA Financial Services Bond - Jan 2028 Index Fund;Regular Plan;IDCW;INF754K01TU0;INF754K01TV8;10.988;31-Dec-2026
+148556;Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund;Direct Plan;IDCW;INF754K01LW3;INF754K01LX1;24.4018;31-Dec-2026
+148558;Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund;Regular Plan;IDCW;INF754K01LS1;INF754K01LT9;23.4587;31-Dec-2026
+148555;Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund;Direct Plan;Growth;INF754K01LV5;;27.6653;31-Dec-2026
+148557;Edelweiss MSCI India Domestic & World Healthcare 45 Index Fund;Regular Plan;Growth;INF754K01LR3;;26.7155;31-Dec-2026
 149254;Edelweiss Nifty 100 Quality 30 Index Fund;Direct Plan;Growth;INF754K01NJ6;;15.2955;31-Dec-2026
 149255;Edelweiss Nifty 100 Quality 30 Index Fund;Direct Plan;IDCW;INF754K01NK4;INF754K01NL2;15.0814;31-Dec-2026
 149256;Edelweiss Nifty 100 Quality 30 Index Fund;Regular Plan;Growth;INF754K01NF4;;14.7988;31-Dec-2026
@@ -3984,6 +4110,10 @@ ICICI Prudential Mutual Fund
 153410;ICICI Prudential CRISIL-IBX Financial Services 3-6 Months Debt Index Fund;Direct Plan;Annual IDCW;INF109K1A070;INF109K1A088;11.2986;31-Dec-2026
 153411;ICICI Prudential CRISIL-IBX Financial Services 3-6 Months Debt Index Fund;Direct Plan;Growth;INF109K1A062;;11.2986;31-Dec-2026
 153409;ICICI Prudential CRISIL-IBX Financial Services 3-6 Months Debt Index Fund;Regular Plan;Growth;INF109K1A039;;11.2723;31-Dec-2026
+149219;ICICI Prudential NASDAQ 100 Index Fund;Direct Plan;Growth;INF109KC1U50;;22.2605;31-Dec-2026
+149221;ICICI Prudential NASDAQ 100 Index Fund;Direct Plan;IDCW;INF109KC1U68;INF109KC1U76;22.2584;31-Dec-2026
+149218;ICICI Prudential NASDAQ 100 Index Fund;Regular Plan;Growth;INF109KC1U27;;21.7234;31-Dec-2026
+149220;ICICI Prudential NASDAQ 100 Index Fund;Regular Plan;IDCW;INF109KC1U35;INF109KC1U43;21.723;31-Dec-2026
 150452;ICICI Prudential Nifty 200 Momentum 30 Index Fund;Direct Plan;Growth;INF109KC11D8;;16.0842;31-Dec-2026
 150453;ICICI Prudential Nifty 200 Momentum 30 Index Fund;Direct Plan;IDCW;INF109KC12D6;INF109KC13D4;16.0818;31-Dec-2026
 150454;ICICI Prudential Nifty 200 Momentum 30 Index Fund;Regular Plan;Growth;INF109KC18C5;;15.6430;31-Dec-2026
@@ -4256,6 +4386,8 @@ Motilal Oswal Mutual Fund
 147797;Motilal Oswal Nifty Next 50 Index Fund;Regular Plan;Growth;INF247L01AD9;;24.5344;31-Dec-2026
 147624;Motilal Oswal Nifty Smallcap 250 Index Fund;Regular Plan;GROWTH;INF247L01924;;37.5596;31-Dec-2026
 147623;Motilal Oswal Nifty Smallcap 250 Index Fund;Direct Plan;Growth;INF247L01932;;39.5214;31-Dec-2026
+148381;Motilal Oswal S&P 500 Index Fund;Direct Plan;GROWTH;INF247L01AG2;;31.3509;31-Dec-2026
+148382;Motilal Oswal S&P 500 Index Fund;Regular Plan;GROWTH;INF247L01AH0;;30.1950;31-Dec-2026
 
 Navi Mutual Fund
 152535;Navi NiftyIT Index Fund;Direct Plan;Growth;INF959L01HM5;;9.6021;31-Dec-2026
@@ -4787,6 +4919,8 @@ Motilal Oswal Mutual Fund
 150520;Motilal Oswal BSE Quality ETF;;;INF247L01BH8;;193.9214;31-Dec-2026
 154003;Motilal Oswal BSE Select IPO ETF;;;INF247L01GI5;;48.7442;31-Dec-2026
 154322;Motilal Oswal BSE Top 10 Banks ETF;;;INF247L01GV8;;19.0346;31-Dec-2026
+114984;Motilal Oswal Nasdaq 100 ETF;;;INF247L01AP3;;249.1807;31-Dec-2026
+149438;Motilal Oswal Nasdaq Q50 ETF;;;INF247L01AU3;;115.0004;31-Dec-2026
 153928;Motilal Oswal Nifty 100 ETF;;;INF247L01GG9;;26.3012;31-Dec-2026
 149801;Motilal Oswal Nifty 200 Momentum 30 ETF;;;INF247L01BK2;;59.8027;31-Dec-2026
 148620;Motilal Oswal Nifty 5 year benchmark G-Sec ETF;;;INF247L01AK4;;65.3761;31-Dec-2026
@@ -4869,20 +5003,122 @@ Tata Mutual Fund
 Open Ended Schemes ( Other Scheme - FoF Overseas )
 
 
+Aditya Birla Sun Life Mutual Fund
+152140;Aditya Birla Sun Life US Treasury 1-3 Year Bond ETFs Passive FOF;Direct Plan;GROWTH;INF209KB16W7;;12.6957;31-Dec-2026
+152139;Aditya Birla Sun Life US Treasury 1-3 Year Bond ETFs Passive FOF;Direct Plan;IDCW;INF209KB17W5;INF209KB18W3;12.6957;31-Dec-2026
+152142;Aditya Birla Sun Life US Treasury 1-3 Year Bond ETFs Passive FOF;Regular Plan;GROWTH;INF209KB13W4;;12.6774;31-Dec-2026
+152144;Aditya Birla Sun Life US Treasury 1-3 Year Bond ETFs Passive FOF;Regular Plan;IDCW;INF209KB14W2;INF209KB15W9;12.6762;31-Dec-2026
+152150;Aditya Birla Sun Life US Treasury 3-10 Year Bond ETFs Passive FOF;Direct Plan;GROWTH;INF209KB12X4;;12.6927;31-Dec-2026
+152145;Aditya Birla Sun Life US Treasury 3-10 Year Bond ETFs Passive FOF;Direct Plan;IDCW;INF209KB13X2;INF209KB14X0;12.6928;31-Dec-2026
+152147;Aditya Birla Sun Life US Treasury 3-10 Year Bond ETFs Passive FOF;Regular Plan;GROWTH;INF209KB19W1;;12.6722;31-Dec-2026
+152149;Aditya Birla Sun Life US Treasury 3-10 Year Bond ETFs Passive FOF;Regular Plan;IDCW;INF209KB10X8;INF209KB11X6;12.6722;31-Dec-2026
+
+Baroda BNP Paribas Mutual Fund
+150285;Baroda BNP Paribas Aqua Fund of Fund;Direct Plan;Growth Option;INF251K01QT5;;15.8212;31-Dec-2026
+150287;Baroda BNP Paribas Aqua Fund of Fund;Direct Plan;IDCW Option;INF251K01QU3;INF251K01QV1;15.8212;31-Dec-2026
+150286;Baroda BNP Paribas Aqua Fund of Fund;Regular Plan;IDCW Option;INF251K01QR9;INF251K01QS7;14.9065;31-Dec-2026
+150284;Baroda BNP Paribas Aqua Fund of Fund;Regular Plan;Growth Option;INF251K01QQ1;;14.9065;31-Dec-2026
+
+DSP Mutual Fund
+119276;DSP Global Clean Energy Overseas Equity Omni FoF;Direct Plan;IDCW;INF740K01PD3;INF740K01PE1;18.5186;31-Dec-2026
+112126;DSP Global Clean Energy Overseas Equity Omni FoF;Regular Plan;Growth;INF740K01284;;25.0119;31-Dec-2026
+112127;DSP Global Clean Energy Overseas Equity Omni FoF;Regular Plan;IDCW;INF740K01292;INF740K01300;17.3910;31-Dec-2026
+119275;DSP Global Clean Energy Overseas Equity Omni FoF;Direct Plan;Growth;INF740K01PC5;;26.5460;31-Dec-2026
+152528;DSP US Specific Debt Passive FoF;Direct Plan;Growth;INF740KA1UJ6;;12.1579;31-Dec-2026
+152529;DSP US Specific Debt Passive FoF;Direct Plan;IDCW;INF740KA1UK4;INF740KA1UL2;12.1579;31-Dec-2026
+152527;DSP US Specific Debt Passive FoF;Regular Plan;Growth;INF740KA1UG2;;12.1410;31-Dec-2026
+152530;DSP US Specific Debt Passive FoF;Regular Plan;IDCW;INF740KA1UH0;INF740KA1UI8;12.1410;31-Dec-2026
+119252;DSP US Specific Equity Omni FoF;Direct Plan;Growth;INF740K01OH7;;96.8694;31-Dec-2026
+119253;DSP US Specific Equity Omni FoF;Direct Plan;IDCW;INF740K01OI5;INF740K01OJ3;77.0797;31-Dec-2026
+117691;DSP US Specific Equity Omni FoF;Regular Plan;Growth;INF740K01LP6;;87.2905;31-Dec-2026
+117692;DSP US Specific Equity Omni FoF;Regular Plan;IDCW;INF740K01LQ4;INF740K01LR2;39.4717;31-Dec-2026
+119277;DSP World Gold Mining Overseas Equity Omni FoF;Direct Plan;Growth;INF740K01OZ9;;53.6197;31-Dec-2026
+119278;DSP World Gold Mining Overseas Equity Omni FoF;Direct Plan;IDCW;INF740K01PA9;INF740K01PB7;32.0956;31-Dec-2026
+106597;DSP World Gold Mining Overseas Equity Omni FoF;Regular Plan;Growth;INF740K01250;;49.6923;31-Dec-2026
+106596;DSP World Gold Mining Overseas Equity Omni FoF;Regular Plan;IDCW;INF740K01268;INF740K01276;30.1025;31-Dec-2026
+119279;DSP World Mining Overseas Equity Omni FoF;Direct Plan;Growth;INF740K01PF8;;29.5770;31-Dec-2026
+119280;DSP World Mining Overseas Equity Omni FoF;Direct Plan;IDCW;INF740K01PG6;INF740K01PH4;26.7138;31-Dec-2026
+112293;DSP World Mining Overseas Equity Omni FoF;Regular Plan;Growth;INF740K01730;;27.2309;31-Dec-2026
+112347;DSP World Mining Overseas Equity Omni FoF;Regular Plan;IDCW;INF740K01748;INF740K01AL8;24.6346;31-Dec-2026
+
+Franklin Templeton Mutual Fund
+118551;Franklin U. S. Opportunities Equity Active Fund of Funds;Direct Plan;Growth;INF090I01JR0;;97.0513;31-Dec-2026
+118550;Franklin U. S. Opportunities Equity Active Fund of Funds;Direct Plan;IDCW;INF090I01JP4;INF090I01JQ2;93.3094;31-Dec-2026
+116633;Franklin U. S. Opportunities Equity Active Fund of Funds;Regular Plan;Growth;INF090I01EW1;;84.7375;31-Dec-2026
+116632;Franklin U. S. Opportunities Equity Active Fund of Funds;Regular Plan;IDCW;INF090I01EV3;INF090I01EU5;82.4094;31-Dec-2026
+
+ICICI Prudential Mutual Fund
+149455;ICICI Prudential Strategic Metal and Energy Equity Fund of Fund;Direct Plan;Growth;INF109KC1Z55;;29.8152;31-Dec-2026
+149458;ICICI Prudential Strategic Metal and Energy Equity Fund of Fund;Direct Plan;IDCW;INF109KC1Z63;INF109KC1Z71;29.8146;31-Dec-2026
+149456;ICICI Prudential Strategic Metal and Energy Equity Fund of Fund;Regular Plan;Growth;INF109KC1Z22;;28.4956;31-Dec-2026
+149457;ICICI Prudential Strategic Metal and Energy Equity Fund of Fund;Regular Plan;IDCW;INF109KC1Z30;INF109KC1Z48;28.4905;31-Dec-2026
+
+Kotak Mahindra Mutual Fund
+148661;Kotak US Specific Equity Passive FOF;Regular Plan;Growth;INF174KA1FR5;;25.5085;31-Dec-2026
+148662;Kotak US Specific Equity Passive FOF;Direct Plan;Growth;INF174KA1FQ7;;26.0973;31-Dec-2026
+
 Mahindra Manulife Mutual Fund
 149230;Mahindra Manulife Asia Pacific REITs FOF;Direct Plan;Growth;INF174V01AY0;;10.3062;31-Dec-2026
 149231;Mahindra Manulife Asia Pacific REITs FOF;Direct Plan;IDCW;INF174V01BA8;INF174V01AZ7;10.3062;31-Dec-2026
 149228;Mahindra Manulife Asia Pacific REITs FOF;Regular Plan;Growth;INF174V01AV6;;9.8123;31-Dec-2026
 149229;Mahindra Manulife Asia Pacific REITs FOF;Regular Plan;IDCW;INF174V01AX2;INF174V01AW4;9.8123;31-Dec-2026
 
+Motilal Oswal Mutual Fund
+152090;Motilal Oswal Developed Market Ex US ETFs Overseas Equity Passive FOF;Direct Plan;Growth;INF247L01BT3;;17.2271;31-Dec-2026
+152091;Motilal Oswal Developed Market Ex US ETFs Overseas Equity Passive FOF;Regular Plan;Growth;INF247L01BS5;;16.9265;31-Dec-2026
+
+Navi Mutual Fund
+149910;Navi NASDAQ100 US Specific Equity Passive FOF;;;INF959L01FZ1;;22.7291;31-Dec-2026
+149911;Navi NASDAQ100 US Specific Equity Passive FOF;;;INF959L01GA2;;22.5442;31-Dec-2026
+149830;Navi Total Stock Market US Specific Equity Passive FoF;;;INF959L01FV0;;21.2649;31-Dec-2026
+149831;Navi Total Stock Market US Specific Equity Passive FoF;;;INF959L01FW8;;21.2643;31-Dec-2026
+
+PGIM India Mutual Fund
+138456;PGIM India Emerging Markets Equity Fund of Fund;Direct Plan;Direct Growth;INF223J01NL0;;21.04;31-Dec-2026
+138453;PGIM India Emerging Markets Equity Fund of Fund;Regular Plan;Regular Growth;INF223J01AY0;;18.19;31-Dec-2026
+138528;PGIM India Global Equity Opportunities Fund of Fund;Direct Plan;Direct Growth;INF223J01NF2;;49.33;31-Dec-2026
+138523;PGIM India Global Equity Opportunities Fund of Fund;Regular Plan;Regular Growth;INF223J01AU8;;43;31-Dec-2026
+149298;PGIM India Global Select Real Estate Securities Fund of Fund;Direct Plan;Direct Growth;INF663L01W63;;13.37;31-Dec-2026
+149299;PGIM India Global Select Real Estate Securities Fund of Fund;Regular Plan;Regular Growth;INF663L01W97;;12.81;31-Dec-2026
+
+SBI Mutual Fund
+148760;SBI US Specific Equity Active FoF;Direct Plan;Growth;INF200KA1U28;;22.7326;31-Dec-2026
+148761;SBI US Specific Equity Active FoF;Direct Plan;IDCW;INF200KA1U36;INF200KA1U44;22.7327;31-Dec-2026
+148762;SBI US Specific Equity Active FoF;Regular Plan;Growth;INF200KA1T96;;21.8045;31-Dec-2026
+148759;SBI US Specific Equity Active FoF;Regular Plan;IDCW;INF200KA1U02;INF200KA1U10;21.8039;31-Dec-2026
+
 Open Ended Schemes ( Other Scheme - FoF Domestic )
 
 
 Aditya Birla Sun Life Mutual Fund
+132175;Aditya Birla Sun Life Aggressive Hybrid Omni FOF;Regular Plan;IDCW;INF084M01085;INF084M01093;39.9107;31-Dec-2026
+132189;Aditya Birla Sun Life Aggressive Hybrid Omni FOF;Direct Plan;IDCW;INF084M01EU0;INF084M01EV8;43.5591;31-Dec-2026
+132185;Aditya Birla Sun Life Aggressive Hybrid Omni FOF;Direct Plan;GROWTH;INF084M01ET2;;47.9594;31-Dec-2026
+132174;Aditya Birla Sun Life Aggressive Hybrid Omni FOF;Regular Plan;GROWTH;INF084M01077;;44.4970;31-Dec-2026
+132179;Aditya Birla Sun Life Conservative Hybrid Active FOF;Regular Plan;IDCW-Re-investment;INF084M01051;INF084M01069;32.6478;31-Dec-2026
+132183;Aditya Birla Sun Life Conservative Hybrid Active FOF;Direct Plan;GROWTH;INF084M01EQ8;;38.3766;31-Dec-2026
+132178;Aditya Birla Sun Life Conservative Hybrid Active FOF;Regular Plan;GROWTH;INF084M01044;;35.8849;31-Dec-2026
+132184;Aditya Birla Sun Life Conservative Hybrid Active FOF;Direct Plan;IDCW-Re-investment;INF084M01ER6;INF084M01ES4;26.0570;31-Dec-2026
+132187;Aditya Birla Sun Life Dynamic Asset Allocation Omni FOF;Direct Plan;IDCW Payout;INF084M01EX4;INF084M01EY2;58.1844;31-Dec-2026
+132186;Aditya Birla Sun Life Dynamic Asset Allocation Omni FOF;Direct Plan;GROWTH;INF084M01EW6;;63.5329;31-Dec-2026
+132180;Aditya Birla Sun Life Dynamic Asset Allocation Omni FOF;Regular Plan;GROWTH;INF084M01101;;57.1783;31-Dec-2026
+132181;Aditya Birla Sun Life Dynamic Asset Allocation Omni FOF;Regular Plan;IDCW Payout;INF084M01119;INF084M01127;52.3384;31-Dec-2026
 120546;Aditya Birla Sun Life Gold Fund;Direct Plan;GROWTH;INF209K01YU5;;36.9802;31-Dec-2026
 120545;Aditya Birla Sun Life Gold Fund;Direct Plan;IDCW;INF209K01YT7;;36.9789;31-Dec-2026
 116796;Aditya Birla Sun Life Gold Fund;Regular Plan;GROWTH;INF209K01PF4;;35.4176;31-Dec-2026
 116795;Aditya Birla Sun Life Gold Fund;Regular Plan;IDCW;INF209K01PG2;INF209K01PH0;35.4158;31-Dec-2026
+131897;Aditya Birla Sun Life Income Plus Arbitrage Active FOF;Direct Plan;IDCW;INF084M01DQ0;INF084M01DR8;26.8067;31-Dec-2026
+131898;Aditya Birla Sun Life Income Plus Arbitrage Active FOF;Direct Plan;GROWTH;INF084M01DP2;;42.8110;31-Dec-2026
+131895;Aditya Birla Sun Life Income Plus Arbitrage Active FOF;Regular Plan;IDCW;INF084M01AI3;INF084M01AJ1;25.2898;31-Dec-2026
+131896;Aditya Birla Sun Life Income Plus Arbitrage Active FOF;Regular Plan;GROWTH;INF084M01AH5;;40.3261;31-Dec-2026
+131865;Aditya Birla Sun Life Multi Asset Omni FoF;Direct Plan;GROWTH;INF084M01DM9;;40.8071;31-Dec-2026
+131864;Aditya Birla Sun Life Multi Asset Omni FoF;Regular Plan;GROWTH;INF084M01AE2;;76.2534;31-Dec-2026
+131866;Aditya Birla Sun Life Multi Asset Omni FoF;Direct Plan;IDCW;INF084M01DN7;INF084M01DO5;36.1786;31-Dec-2026
+131863;Aditya Birla Sun Life Multi Asset Omni FoF;Regular Plan;IDCW;INF084M01AF9;INF084M01AG7;65.3302;31-Dec-2026
+150688;Aditya Birla Sun Life Multi-Asset Passive FOF;Direct Plan;GROWTH;INF209KB15M0;;17.7474;31-Dec-2026
+150689;Aditya Birla Sun Life Multi-Asset Passive FOF;Direct Plan;IDCW;INF209KB16M8;INF209KB17M6;17.7482;31-Dec-2026
+150690;Aditya Birla Sun Life Multi-Asset Passive FOF;Regular Plan;GROWTH;INF209KB12M7;;17.5065;31-Dec-2026
+150691;Aditya Birla Sun Life Multi-Asset Passive FOF;Regular Plan;IDCW;INF209KB13M5;INF209KB14M3;17.5066;31-Dec-2026
 
 Bandhan Mutual Fund
 118485;Bandhan Aggressive Hybrid Passive FOF;Direct Plan;Growth;INF194K012B6;;53.5512;31-Dec-2026
@@ -4929,20 +5165,62 @@ DSP Mutual Fund
 152184;DSP Gold ETF Fund of Fund;Direct Plan;IDCW;INF740KA1TL4;INF740KA1TM2;19.3712;31-Dec-2026
 152182;DSP Gold ETF Fund of Fund;Regular Plan;Growth;INF740KA1TH2;;19.1484;31-Dec-2026
 152181;DSP Gold ETF Fund of Fund;Regular Plan;IDCW;INF740KA1TI0;INF740KA1TJ8;19.1484;31-Dec-2026
+130493;DSP Income Plus Arbitrage Omni FoF;Direct Plan;Growth;INF740K01Z50;;24.1554;31-Dec-2026
+130491;DSP Income Plus Arbitrage Omni FoF;Direct Plan;IDCW;INF740K01Z68;INF740K01Z76;18.7336;31-Dec-2026
+130492;DSP Income Plus Arbitrage Omni FoF;Regular Plan;Growth;INF740K01Z27;;22.6870;31-Dec-2026
+130490;DSP Income Plus Arbitrage Omni FoF;Regular Plan;IDCW;INF740K01Z35;INF740K01Z43;16.7606;31-Dec-2026
+154167;DSP Multi Asset Omni Fund of Funds;Direct Plan;Growth;INF740KA1YE9;;10.3959;31-Dec-2026
+154166;DSP Multi Asset Omni Fund of Funds;Direct Plan;IDCW;INF740KA1YF6;INF740KA1YG4;10.3959;31-Dec-2026
+154165;DSP Multi Asset Omni Fund of Funds;Regular Plan;Growth;INF740KA1YB5;;10.3298;31-Dec-2026
+154168;DSP Multi Asset Omni Fund of Funds;Regular Plan;IDCW;INF740KA1YC3;INF740KA1YD1;10.3298;31-Dec-2026
 153487;DSP Silver ETF Fund of Fund;Direct Plan;Growth;INF740KA1VZ0;;15.1651;31-Dec-2026
 153489;DSP Silver ETF Fund of Fund;Direct Plan;IDCW;INF740KA1WA1;INF740KA1WB9;15.1651;31-Dec-2026
 153486;DSP Silver ETF Fund of Fund;Regular Plan;Growth;INF740KA1VW7;;15.0601;31-Dec-2026
 153488;DSP Silver ETF Fund of Fund;Regular Plan;IDCW;INF740KA1VX5;INF740KA1VY3;15.0601;31-Dec-2026
 
 Edelweiss Mutual Fund
+149401;BHARAT Bond ETF FOF - April 2032;Direct Plan;Growth;INF754K01NY5;;13.3671;31-Dec-2026
+149402;BHARAT Bond ETF FOF - April 2032;Direct Plan;Dividend;INF754K01NZ2;INF754K01OA3;12.7739;31-Dec-2026
+149400;BHARAT Bond ETF FOF - April 2032;Regular Plan;Dividend;INF754K01NW9;INF754K01NX7;12.774;31-Dec-2026
+149399;BHARAT Bond ETF FOF - April 2032;Regular Plan;Growth;INF754K01NV1;;13.3672;31-Dec-2026
+150989;BHARAT Bond ETF FOF - April 2033;Direct Plan;Growth;INF754K01RC2;;13.0531;31-Dec-2026
+150990;BHARAT Bond ETF FOF - April 2033;Direct Plan;IDCW;INF754K01RD0;INF754K01RE8;13.0531;31-Dec-2026
+150991;BHARAT Bond ETF FOF - April 2033;Regular Plan;Growth;INF754K01QY8;;13.0531;31-Dec-2026
+150988;BHARAT Bond ETF FOF - April 2033;Regular Plan;IDCW;INF754K01QZ5;INF754K01RA6;13.0531;31-Dec-2026
+147857;Bharat Bond FOF - April 2030;Direct Plan;Growth;INF754K01KY1;;16.0801;31-Dec-2026
+147855;Bharat Bond FOF - April 2030;Direct Plan;IDCW;INF754K01KZ8;INF754K01LA9;16.0801;31-Dec-2026
+147854;Bharat Bond FOF - April 2030;Regular Plan;Growth;INF754K01KV7;;16.0801;31-Dec-2026
+147856;Bharat Bond FOF - April 2030;Regular Plan;IDCW;INF754K01KW5;INF754K01KX3;16.0801;31-Dec-2026
+148453;BHARAT Bond FOF- April 2031;Direct Plan;IDCW;INF754K01LP7;INF754K01LQ5;14.2845;31-Dec-2026
+148451;BHARAT Bond FOF- April 2031;Regular Plan;IDCW;INF754K01LM4;INF754K01LN2;14.2845;31-Dec-2026
+148450;BHARAT Bond FOF- April 2031;Direct Plan;Growth;INF754K01LO0;;14.2845;31-Dec-2026
+148452;BHARAT Bond FOF- April 2031;Regular Plan;Growth;INF754K01LL6;;14.2845;31-Dec-2026
 150581;Edelweiss Gold and Silver ETF FOF;Direct Plan;Growth;INF754K01OX5;;24.756;31-Dec-2026
 150578;Edelweiss Gold and Silver ETF FOF;Direct Plan;IDCW;INF754K01OY3;INF754K01OZ0;23.547;31-Dec-2026
 150579;Edelweiss Gold and Silver ETF FOF;Regular Plan;Growth;INF754K01OT3;;24.338;31-Dec-2026
 150580;Edelweiss Gold and Silver ETF FOF;Regular Plan;IDCW;INF754K01OU1;INF754K01OV9;23.131;31-Dec-2026
 154208;Edelweiss Gold ETF Fund of Fund;Direct Plan;Growth;INF754K01WP4;;7.6283;31-Dec-2026
 154209;Edelweiss Gold ETF Fund of Fund;Regular Plan;Growth;INF754K01WQ2;;7.598;31-Dec-2026
+153714;Edelweiss Income Plus Arbitrage Omni Fund of Funds;Regular Plan;Dividend Payout;INF754K01VK7;INF754K01VL5;10.5829;31-Dec-2026
+153712;Edelweiss Income Plus Arbitrage Omni Fund of Funds;Direct Plan;Growth;INF754K01VF7;;10.8046;31-Dec-2026
+153715;Edelweiss Income Plus Arbitrage Omni Fund of Funds;Direct Plan;Dividend Payout;INF754K01VG5;INF754K01VH3;10.6208;31-Dec-2026
+153713;Edelweiss Income Plus Arbitrage Omni Fund of Funds;Regular Plan;Growth;INF754K01VJ9;;10.7667;31-Dec-2026
+153776;Edelweiss Multi Asset Omni Fund of Fund;Direct Plan;Growth;INF754K01VN1;;11.178;31-Dec-2026
+153777;Edelweiss Multi Asset Omni Fund of Fund;Direct Plan;IDCW;INF754K01VO9;INF754K01VP6;11.178;31-Dec-2026
+153779;Edelweiss Multi Asset Omni Fund of Fund;Regular Plan;Growth;INF754K01VR2;;10.9799;31-Dec-2026
+153778;Edelweiss Multi Asset Omni Fund of Fund;Regular Plan;IDCW;INF754K01VS0;INF754K01VT8;10.9799;31-Dec-2026
 154072;Edelweiss Silver ETF Fund of Fund;Direct Plan;Growth;INF754K01VZ5;;6.4213;31-Dec-2026
 154075;Edelweiss Silver ETF Fund of Fund;Regular Plan;Growth;INF754K01WD0;;6.3927;31-Dec-2026
+
+Franklin Templeton Mutual Fund
+118543;Franklin India Dynamic Asset Allocation Active Fund of Funds;Direct Plan;Growth;INF090I01HV6;;196.5770;31-Dec-2026
+118542;Franklin India Dynamic Asset Allocation Active Fund of Funds;Direct Plan;IDCW;INF090I01HT0;INF090I01HU8;48.3815;31-Dec-2026
+101657;Franklin India Dynamic Asset Allocation Active Fund of Funds;Regular Plan;IDCW;INF090I01247;INF090I01254;40.6758;31-Dec-2026
+101656;Franklin India Dynamic Asset Allocation Active Fund of Funds;Regular Plan;Growth;INF090I01262;;171.6697;31-Dec-2026
+132990;Franklin India Income Plus Arbitrage Active Fund of Funds;Direct Plan;IDCW;INF090I01LI5;INF090I01LJ3;23.6535;31-Dec-2026
+132987;Franklin India Income Plus Arbitrage Active Fund of Funds;Regular Plan;Growth;INF090I01LE4;;22.7737;31-Dec-2026
+132989;Franklin India Income Plus Arbitrage Active Fund of Funds;Direct Plan;Growth;INF090I01LH7;;25.8063;31-Dec-2026
+132988;Franklin India Income Plus Arbitrage Active Fund of Funds;Regular Plan;IDCW;INF090I01LF1;INF090I01LG9;21.0336;31-Dec-2026
 
 HDFC Mutual Fund
 153860;HDFC Diversified Equity All Cap Active FOF;Direct Plan;Growth Option;INF179KC1JU4;;10.5171;31-Dec-2026
@@ -4967,6 +5245,9 @@ HDFC Mutual Fund
 150737;HDFC Silver ETF Fund of Fund;Direct Plan;Growth Option;INF179KC1DU7;;24.2697;31-Dec-2026
 
 ICICI Prudential Mutual Fund
+120700;ICICI Prudential Aggressive Hybrid Active FOF;Direct Plan;Growth;INF109K01X40;;253.2410;31-Dec-2026
+102135;ICICI Prudential Aggressive Hybrid Active FOF;Regular Plan;Growth;INF109K01852;;233.2737;31-Dec-2026
+102136;ICICI Prudential Aggressive Hybrid Active FOF - Dividend Option;Regular Plan;IDCW;INF109K01FR2;INF109K01860;180.8309;31-Dec-2026
 143904;ICICI Prudential BHARAT 22 FOF;Regular Plan;Cumulative;INF109KC1FW3;;33.9310;31-Dec-2026
 143903;ICICI Prudential BHARAT 22 FOF;Direct Plan;Cumulative;INF109KC1FX1;;33.9444;31-Dec-2026
 149331;ICICI Prudential BSE 500 ETF FOF;Direct Plan;Growth;INF109KC1V91;;16.1684;31-Dec-2026
@@ -4977,6 +5258,16 @@ ICICI Prudential Mutual Fund
 120703;ICICI Prudential Diversified Debt Strategy Active FOF;Direct Plan;IDCW;INF109K01X57;INF109K01X65;44.2805;31-Dec-2026
 102141;ICICI Prudential Diversified Debt Strategy Active FOF;Regular Plan;Growth;INF109K01878;;48.2065;31-Dec-2026
 102143;ICICI Prudential Diversified Debt Strategy Active FOF - Dividend option;Regular Plan;IDCW;INF109K01FS0;INF109K01886;42.0485;31-Dec-2026
+154266;ICICI Prudential Diversified Equity All Cap Active FOF;Direct Plan;Growth;INF109K1A468;;10.7535;31-Dec-2026
+154265;ICICI Prudential Diversified Equity All Cap Active FOF;Regular Plan;Growth;INF109K1A450;;10.6681;31-Dec-2026
+148035;ICICI Prudential Diversified Equity All Cap Omni FOF;Direct Plan;Growth;INF109KC1I49;;33.9160;31-Dec-2026
+148036;ICICI Prudential Diversified Equity All Cap Omni FOF;Direct Plan;IDCW;INF109KC1I64;INF109KC1I56;26.4138;31-Dec-2026
+148033;ICICI Prudential Diversified Equity All Cap Omni FOF;Regular Plan;Growth;INF109KC1I15;;32.3162;31-Dec-2026
+148034;ICICI Prudential Diversified Equity All Cap Omni FOF;Regular Plan;IDCW;INF109KC1I31;INF109KC1I23;24.9861;31-Dec-2026
+120679;ICICI Prudential Dynamic Asset Allocation Active FOF;Direct Plan;Growth;INF109K01X16;;141.6213;31-Dec-2026
+120680;ICICI Prudential Dynamic Asset Allocation Active FOF;Direct Plan;IDCW;INF109K01W90;INF109K01X08;111.0589;31-Dec-2026
+102137;ICICI Prudential Dynamic Asset Allocation Active FOF;Regular Plan;Growth;INF109K01837;;126.3231;31-Dec-2026
+102138;ICICI Prudential Dynamic Asset Allocation Active FOF- Dividend;Regular Plan;IDCW;INF109K01FJ9;INF109K01845;97.0785;31-Dec-2026
 120685;ICICI Prudential Gold ETF FOF;Direct Plan;Growth;INF109K01U92;;39.2512;31-Dec-2026
 120686;ICICI Prudential Gold ETF FOF;Direct Plan;IDCW;INF109K01U76;INF109K01U84;39.2548;31-Dec-2026
 115833;ICICI Prudential Gold ETF FOF;Regular Plan;Growth;INF109K01TK8;;37.7278;31-Dec-2026
@@ -4989,6 +5280,8 @@ ICICI Prudential Mutual Fund
 120242;ICICI Prudential Multi Sector Passive FOF;Direct Plan;Growth;INF109K01W58;;183.8185;31-Dec-2026
 102133;ICICI Prudential Multi Sector Passive FOF;Regular Plan;Growth;INF109K01795;;175.1200;31-Dec-2026
 102134;ICICI Prudential Multi Sector Passive FOF-Dividend Option;Regular Plan;IDCW;INF109K01DW7;INF109K01803;136.4405;31-Dec-2026
+154449;ICICI Prudential Multi-Asset Active FOF;Direct Plan;Growth;INF109K1A559;;9.9285;31-Dec-2026
+154450;ICICI Prudential Multi-Asset Active FOF;Regular Plan;Growth;INF109K1A542;;9.8786;31-Dec-2026
 148822;ICICI Prudential Nifty 100 Low Volatility 30 ETF FOF;Direct Plan;Growth;INF109KC1P81;;18.7134;31-Dec-2026
 148823;ICICI Prudential Nifty 100 Low Volatility 30 ETF FOF;Direct Plan;IDCW;INF109KC1Q07;INF109KC1P99;18.7134;31-Dec-2026
 148821;ICICI Prudential Nifty 100 Low Volatility 30 ETF FOF;Regular Plan;Growth;INF109KC1P57;;18.2484;31-Dec-2026
@@ -5001,6 +5294,10 @@ ICICI Prudential Mutual Fund
 153395;ICICI Prudential Nifty EV & New Age Automotive ETF FOF;Direct Plan;IDCW;INF109K1A146;INF109K1A138;12.1520;31-Dec-2026
 153396;ICICI Prudential Nifty EV & New Age Automotive ETF FOF;Regular Plan;Growth;INF109K1A096;;12.0850;31-Dec-2026
 153393;ICICI Prudential Nifty EV & New Age Automotive ETF FOF;Regular Plan;IDCW;INF109K1A112;INF109K1A104;12.0850;31-Dec-2026
+149441;ICICI Prudential Passive Multi-Asset Fund of Funds;Direct Plan;Growth;INF109KC1Y15;;17.0756;31-Dec-2026
+149442;ICICI Prudential Passive Multi-Asset Fund of Funds;Direct Plan;IDCW;INF109KC1Y23;INF109KC1Y31;17.0867;31-Dec-2026
+149439;ICICI Prudential Passive Multi-Asset Fund of Funds;Regular Plan;Growth;INF109KC1X81;;16.7174;31-Dec-2026
+149440;ICICI Prudential Passive Multi-Asset Fund of Funds;Regular Plan;IDCW;INF109KC1X99;INF109KC1Y07;16.7175;31-Dec-2026
 149775;ICICI Prudential Silver ETF FOF;Direct Plan;Growth;INF109KC1Y98;;22.4401;31-Dec-2026
 149776;ICICI Prudential Silver ETF FOF;Direct Plan;IDCW;INF109KC1Z06;INF109KC1Z14;22.4404;31-Dec-2026
 149777;ICICI Prudential Silver ETF FOF;Regular Plan;Growth;INF109KC1Y64;;21.9072;31-Dec-2026
@@ -5017,6 +5314,10 @@ Kotak Mahindra Mutual Fund
 150822;Kotak Income Plus Arbitrage Omni FOF;Direct Plan;Growth;INF174KA1KJ2;;13.4191;31-Dec-2026
 150823;Kotak Income Plus Arbitrage Omni FOF;Direct Plan;IDCW;INF174KA1KK0;INF174KA1KL8;13.4192;31-Dec-2026
 150821;Kotak Income Plus Arbitrage Omni FOF;Regular Plan;IDCW;INF174KA1KH6;INF174KA1KI4;13.3296;31-Dec-2026
+119777;Kotak Multi Asset Omni FOF;Direct Plan;Growth;INF174K01LN3;;266.491;31-Dec-2026
+119776;Kotak Multi Asset Omni FOF;Direct Plan;Payout of Income Distribution cum capital withdrawal option;INF174K01LO1;INF174K01LP8;261.695;31-Dec-2026
+102574;Kotak Multi Asset Omni FOF;Regular Plan;Growth;INF174K01468;;245.093;31-Dec-2026
+102573;Kotak Multi Asset Omni FOF;Regular Plan;Payout of Income Distribution cum capital withdrawal option;INF174K01484;INF174K01476;238.574;31-Dec-2026
 154275;Kotak Multi Factor Passive FOF;Direct Plan;Growth;INF174KA1ZG6;;10.894;31-Dec-2026
 154276;Kotak Multi Factor Passive FOF;Regular Plan;Growth;INF174KA1ZH4;;10.875;31-Dec-2026
 151603;Kotak Silver ETF Fund of Fund;Direct Plan;Growth;INF174KA1MQ3;;19.6858;31-Dec-2026
@@ -5033,6 +5334,8 @@ Motilal Oswal Mutual Fund
 154113;Motilal Oswal Diversified Equity Flexicap Passive Fund of Funds;Regular Plan;Growth;INF247L01GM7;;10.5610;31-Dec-2026
 150642;Motilal Oswal Gold and Silver Passive Fund of Funds;Direct Plan;Growth;INF247L01BM8;;23.1665;31-Dec-2026
 150641;Motilal Oswal Gold and Silver Passive Fund of Funds;Regular Plan;Growth;INF247L01BN6;;22.8324;31-Dec-2026
+148747;Motilal Oswal Multi Asset Passive Fund of Fund;;;INF247L01AL2;;18.6322;31-Dec-2026
+148748;Motilal Oswal Multi Asset Passive Fund of Fund;;;INF247L01AM0;;18.0801;31-Dec-2026
 154239;Motilal Oswal Multi Factor Passive Fund of Funds;;;INF247L01GT2;;10.0521;31-Dec-2026
 154238;Motilal Oswal Multi Factor Passive Fund of Funds;;;INF247L01GU0;;10.0034;31-Dec-2026
 145552;Motilal Oswal Nasdaq 100 Fund of Fund;;;INF247L01718;;58.0971;31-Dec-2026
@@ -5061,10 +5364,22 @@ Nippon India Mutual Fund
 149759;Nippon India Silver ETF FOF;Regular Plan;Growth Option;INF204KC1345;;21.9678;31-Dec-2026
 
 Quantum Mutual Fund
+112039;Quantum Diversified Equity All Cap Active FOF;Direct Plan;Growth Option;INF082J01093;;90.535;31-Dec-2026
+112038;Quantum Diversified Equity All Cap Active FOF;Direct Plan;IDCW;INF082J01101;INF082J01119;89.251;31-Dec-2026
+141063;Quantum Diversified Equity All Cap Active FOF;Regular Plan;Growth Option;INF082J01275;;88.262;31-Dec-2026
+141062;Quantum Diversified Equity All Cap Active FOF;Regular Plan;IDCW;INF082J01283;INF082J01291;86.982;31-Dec-2026
 115132;Quantum Gold ETF FOF;Direct Plan;Growth Option;INF082J01150;;46.9813;31-Dec-2026
 141064;Quantum Gold ETF FOF;Regular Plan;Growth Option;INF082J01358;;46.1667;31-Dec-2026
+117608;Quantum Multi Asset Active FOF;Direct Plan;Growth Option;INF082J01168;;36.6993;31-Dec-2026
+141072;Quantum Multi Asset Active FOF;Regular Plan;Growth Option;INF082J01341;;35.6707;31-Dec-2026
+150390;Quantum Nifty 50 ETF FOF;Direct Plan;Growth Option;INF082J01416;;15.0435;31-Dec-2026
+150389;Quantum Nifty 50 ETF FOF;Regular Plan;Growth Option;INF082J01424;;14.9651;31-Dec-2026
 
 SBI Mutual Fund
+153832;SBI Dynamic Asset Allocation Active FoF;Direct Plan;Growth;INF200KB1AA9;;10.7027;31-Dec-2026
+153831;SBI Dynamic Asset Allocation Active FoF;Regular Plan;Growth;INF200KB1977;;10.5585;31-Dec-2026
+153834;SBI Dynamic Asset Allocation Active FoF;Regular Plan;IDCW;INF200KB1985;INF200KB1993;10.5585;31-Dec-2026
+153833;SBI Dynamic Asset Allocation Active FoF;Direct Plan;IDCW;INF200KB1AB7;INF200KB1AC5;10.7020;31-Dec-2026
 119789;SBI GOLD FUND;Direct Plan;IDCW;INF200K01RN3;INF200K01RO1;37.4021;31-Dec-2026
 115677;SBI GOLD FUND;Regular Plan;IDCW;INF200K01HB9;INF200K01HC7;35.7042;31-Dec-2026
 115676;SBI GOLD FUND;Regular Plan;Growth;INF200K01HA1;;35.6986;31-Dec-2026
@@ -5240,6 +5555,12 @@ PGIM India Mutual Fund
 133839;PGIM India Flexi Cap Fund;Direct Plan;Direct Growth;INF663L01FF1;;46.75;31-Dec-2026
 133838;PGIM India Flexi Cap Fund;Regular Plan;Regular IDCW;INF663L01FK1;INF663L01FL9;19.19;31-Dec-2026
 133836;PGIM India Flexi Cap Fund;Regular Plan;Regular Growth;INF663L01FJ3;;39.25;31-Dec-2026
+
+PPFAS Mutual Fund
+122639;Parag Parikh Flexi Cap Fund;Direct Plan;Growth;INF879O01027;;95.7307;31-Dec-2026
+153964;Parag Parikh Flexi Cap Fund;Direct Plan;Monthly IDCW Payout;;INF879O01308;95.7307;31-Dec-2026
+122640;Parag Parikh Flexi Cap Fund;Regular Plan;Growth;INF879O01019;;87.0514;31-Dec-2026
+153965;Parag Parikh Flexi Cap Fund;Regular Plan;Monthly IDCW Payout;;INF879O01324;87.0515;31-Dec-2026
 
 quant Mutual Fund
 109830;Quant Flexi Cap Fund;Regular Plan;Growth Option;INF966L01457;;103.6464;31-Dec-2026
@@ -7901,6 +8222,12 @@ WhiteOak Capital Mutual Fund
 Open Ended Schemes ( Equity Schemes - Large & Mid Cap Fund )
 
 
+Axis Mutual Fund
+145110;Axis Large & Mid Cap Fund;Direct Plan;Growth Option;INF846K01J46;;40.66;31-Dec-2026
+145109;Axis Large & Mid Cap Fund;Direct Plan;IDCW Option;INF846K01J53;INF846K01J61;27.28;31-Dec-2026
+145112;Axis Large & Mid Cap Fund;Regular Plan;Growth Option;INF846K01J79;;36.34;31-Dec-2026
+145111;Axis Large & Mid Cap Fund;Regular Plan;IDCW Option;INF846K01J87;INF846K01J95;21.20;31-Dec-2026
+
 Bajaj Finserv Mutual Fund
 152408;Bajaj Finserv Large & Mid Cap Fund;Direct Plan;Growth;INF0QA701763;;13.331;31-Dec-2026
 152405;Bajaj Finserv Large & Mid Cap Fund;Direct Plan;IDCW;INF0QA701771;INF0QA701789;13.331;31-Dec-2026
@@ -8341,6 +8668,12 @@ Bandhan Mutual Fund
 154601;Bandhan Contra Fund;Regular Plan;Annual IDCW;INF194KB1LA4;INF194KB1LB2;10.4665;31-Dec-2026
 154598;Bandhan Contra Fund;Regular Plan;Growth;INF194KB1KU4;;10.4665;31-Dec-2026
 
+ICICI Prudential Mutual Fund
+154740;ICICI Prudential Contra Fund;Direct Plan;Growth;INF109K1A682;;10.28;31-Dec-2026
+154743;ICICI Prudential Contra Fund;Direct Plan;IDCW;INF109K1A708;INF109K1A690;10.28;31-Dec-2026
+154741;ICICI Prudential Contra Fund;Regular Plan;Growth;INF109K1A658;;10.25;31-Dec-2026
+154742;ICICI Prudential Contra Fund;Regular Plan;IDCW;INF109K1A674;INF109K1A666;10.25;31-Dec-2026
+
 Invesco Mutual Fund
 120348;Invesco India Contra Fund;Direct Plan;Growth;INF205K01LE4;;169.95;31-Dec-2026
 120349;Invesco India Contra Fund;Direct Plan;IDCW;INF205K01LC8;INF205K01LD6;70.77;31-Dec-2026
@@ -8458,6 +8791,10 @@ DSP Mutual Fund
 152207;DSP Banking & Financial Services Fund;Direct Plan;IDCW;INF740KA1TR1;INF740KA1TS9;13.3030;31-Dec-2026
 152208;DSP Banking & Financial Services Fund;Regular Plan;Growth;INF740KA1TN0;;15.0960;31-Dec-2026
 152209;DSP Banking & Financial Services Fund;Regular Plan;IDCW;INF740KA1TO8;INF740KA1TP5;13.8290;31-Dec-2026
+145454;DSP Healthcare Fund;Direct Plan;Growth;INF740KA1LG1;;56.2110;31-Dec-2026
+145455;DSP Healthcare Fund;Direct Plan;IDCW;INF740KA1LH9;INF740KA1LI7;32.5060;31-Dec-2026
+145456;DSP Healthcare Fund;Regular Plan;Growth;INF740KA1LD8;;49.9660;31-Dec-2026
+145453;DSP Healthcare Fund;Regular Plan;IDCW;INF740KA1LE6;INF740KA1LF3;28.9440;31-Dec-2026
 
 Groww Mutual Fund
 152254;Groww Banking & Financial Services Fund;Direct Plan;Growth;INF666M01HS1;;13.2222;31-Dec-2026
@@ -8547,6 +8884,10 @@ Axis Mutual Fund
 152204;Axis India Manufacturing Fund;Direct Plan;IDCW Option;INF846K017S1;INF846K018S9;17.59;31-Dec-2026
 152205;Axis India Manufacturing Fund;Regular Plan;Growth Option;INF846K013S0;;16.89;31-Dec-2026
 152203;Axis India Manufacturing Fund;Regular Plan;IDCW Option;INF846K014S8;INF846K015S5;16.89;31-Dec-2026
+148634;Axis Innovation Fund;Direct Plan;Growth Option;INF846K01X71;;24.57;31-Dec-2026
+148632;Axis Innovation Fund;Direct Plan;IDCW Option;INF846K01X89;INF846K01X97;20.57;31-Dec-2026
+148631;Axis Innovation Fund;Regular Plan;Growth Option;INF846K01Y05;;22.82;31-Dec-2026
+148633;Axis Innovation Fund;Regular Plan;IDCW Option;INF846K01Y13;INF846K01Y21;19.10;31-Dec-2026
 153083;Axis Momentum Fund;Direct Plan;Growth Option;INF846K011Z9;;9.56;31-Dec-2026
 153084;Axis Momentum Fund;Direct Plan;IDCW Option;INF846K013Z5;INF846K015Z0;9.56;31-Dec-2026
 153085;Axis Momentum Fund;Regular Plan;Growth Option;INF846K010Z1;;9.27;31-Dec-2026
@@ -8617,6 +8958,10 @@ DSP Mutual Fund
 119248;DSP India T.I.G.E.R. Fund;Direct Plan;IDCW;INF740K01PV5;INF740K01PW3;56.5990;31-Dec-2026
 102434;DSP India T.I.G.E.R. Fund;Regular Plan;Growth;INF740K01151;;348.5230;31-Dec-2026
 102435;DSP India T.I.G.E.R. Fund;Regular Plan;IDCW;INF740K01136;INF740K01144;30.2060;31-Dec-2026
+119028;DSP Natural Resources And New Energy Fund;Direct Plan;Growth;INF740K01QA7;;116.8530;31-Dec-2026
+119029;DSP Natural Resources And New Energy Fund;Direct Plan;IDCW;INF740K01QB5;INF740K01QC3;36.9570;31-Dec-2026
+108202;DSP Natural Resources And New Energy Fund;Regular Plan;Growth;INF740K01060;;103.3170;31-Dec-2026
+108203;DSP Natural Resources And New Energy Fund;Regular Plan;IDCW;INF740K01045;INF740K01052;30.3570;31-Dec-2026
 147306;DSP Quant Fund;Direct Plan;Growth;INF740KA1NQ6;;22.0850;31-Dec-2026
 147304;DSP Quant Fund;Direct Plan;IDCW;INF740KA1NR4;INF740KA1NS2;16.8660;31-Dec-2026
 147303;DSP Quant Fund;Regular Plan;Growth;INF740KA1NN3;;20.8940;31-Dec-2026
@@ -8747,6 +9092,10 @@ Nippon India Mutual Fund
 149327;Nippon India Taiwan Equity Fund;Direct Plan;IDCW option;INF204KC1311;INF204KC1329;23.6035;31-Dec-2026
 149328;Nippon India Taiwan Equity Fund;Regular Plan;Growth Option;INF204KC1279;;21.9545;31-Dec-2026
 149325;Nippon India Taiwan Equity Fund;Regular Plan;IDCW option;INF204KC1287;INF204KC1295;21.9545;31-Dec-2026
+134925;Nippon India US Equity Opportunities Fund;Direct Plan;IDCW Option;INF204KA16G3;INF204KA17G1;45.4120;31-Dec-2026
+134924;Nippon India US Equity Opportunities Fund;Regular Plan;IDCW Option;INF204KA13G0;INF204KA14G8;40.0517;31-Dec-2026
+134923;Nippon India US Equity Opportunities Fund;Direct Plan;Growth Option;INF204KA15G5;;45.4120;31-Dec-2026
+134922;Nippon India US Equity Opportunities Fund;Regular Plan;Growth Option;INF204KA12G2;;40.0517;31-Dec-2026
 
 NJ Mutual Fund
 154451;NJ Momentum Fund;Direct Plan;Growth Option;INF0J8L01172;;10.61;31-Dec-2026
@@ -8777,6 +9126,10 @@ Sundaram Mutual Fund
 153670;Sundaram Multi-Factor Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);INF903JA1LU8;INF903JA1LT0;9.9920;31-Dec-2026
 153667;Sundaram Multi-Factor Fund;Regular Plan;GROWTH;INF903JA1LY0;;9.7677;31-Dec-2026
 153671;Sundaram Multi-Factor Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);INF903JA1LX2;INF903JA1LW4;9.7677;31-Dec-2026
+144835;Sundaram Services Fund;Direct Plan;GROWTH;INF903JA1FA2;;40.4104;31-Dec-2026
+144836;Sundaram Services Fund;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);INF903JA1FB0;INF903JA1FC8;24.0675;31-Dec-2026
+144838;Sundaram Services Fund;Regular Plan;GROWTH;INF903JA1EX7;;36.7240;31-Dec-2026
+144839;Sundaram Services Fund;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);INF903JA1EY5;INF903JA1EZ2;21.8306;31-Dec-2026
 
 UTI Mutual Fund
 120780;UTI - India Consumer Fund;Direct Plan;Growth;INF789F01VF3;;64.8279;31-Dec-2026
@@ -9354,17 +9707,35 @@ Canara Robeco Mutual Fund
 153466;Canara Robeco Multi Asset Allocation Fund;Regular Plan;Growth;INF760K01LG3;;11.3700;31-Dec-2026
 153467;Canara Robeco Multi Asset Allocation Fund;Regular Plan;IDCW;INF760K01LI9;INF760K01LK5;10.8000;31-Dec-2026
 
+DSP Mutual Fund
+152056;DSP Multi Asset Allocation Fund;Direct Plan;Growth;INF740KA1TE9;;16.5403;31-Dec-2026
+152055;DSP Multi Asset Allocation Fund;Direct Plan;IDCW;INF740KA1TF6;INF740KA1TG4;15.7533;31-Dec-2026
+152053;DSP Multi Asset Allocation Fund;Regular Plan;Growth;INF740KA1TB5;;15.8742;31-Dec-2026
+152054;DSP Multi Asset Allocation Fund;Regular Plan;IDCW;INF740KA1TC3;INF740KA1TD1;14.3047;31-Dec-2026
+
 Groww Mutual Fund
 153821;Groww Multi Asset Allocation Fund;Direct Plan;Growth;INF666M01MA9;;10.4027;31-Dec-2026
 153852;Groww Multi Asset Allocation Fund;Direct Plan;Income Distribution cum capital withdrawal;INF666M01MB7;INF666M01MC5;10.3996;31-Dec-2026
 153851;Groww Multi Asset Allocation Fund;Regular Plan;Growth;INF666M01MD3;;10.1738;31-Dec-2026
 153850;Groww Multi Asset Allocation Fund;Regular Plan;Income Distribution cum capital withdrawal;INF666M01ME1;INF666M01MF8;10.1741;31-Dec-2026
 
+HDFC Mutual Fund
+103131;HDFC Multi Asset Allocation Fund;Regular Plan;Growth Option;INF179K01AP0;;75.237;31-Dec-2026
+119131;HDFC Multi Asset Allocation Fund;Direct Plan;Growth Option;INF179K01XW8;;85.228;31-Dec-2026
+103130;HDFC Multi Asset Allocation Fund;Regular Plan;IDCW Option;INF179K01AN5;INF179K01AO3;17.123;31-Dec-2026
+119130;HDFC Multi Asset Allocation Fund;Direct Plan;IDCW Option;INF179K01XU2;INF179K01XV0;21.718;31-Dec-2026
+
 HSBC Mutual Fund
 152380;HSBC Multi Asset Allocation Fund;Direct Plan;Growth;INF336L01RI3;;14.6423;31-Dec-2026
 152381;HSBC Multi Asset Allocation Fund;Direct Plan;IDCW;INF336L01RJ1;INF336L01RK9;14.2721;31-Dec-2026
 152378;HSBC Multi Asset Allocation Fund;Regular Plan;Growth;INF336L01RF9;;14.0906;31-Dec-2026
 152379;HSBC Multi Asset Allocation Fund;Regular Plan;IDCW;INF336L01RG7;INF336L01RH5;12.8636;31-Dec-2026
+
+ICICI Prudential Mutual Fund
+120334;ICICI Prudential Multi Asset Allocation Fund;Direct Plan;Growth;INF109K015K4;;882.4490;31-Dec-2026
+120335;ICICI Prudential Multi Asset Allocation Fund;Direct Plan;IDCW;INF109K013K9;INF109K014K7;57.6151;31-Dec-2026
+101144;ICICI Prudential Multi Asset Allocation Fund;Regular Plan;Growth;INF109K01761;;794.5259;31-Dec-2026
+101143;ICICI Prudential Multi Asset Allocation Fund;Regular Plan;IDCW;INF109K01ED5;INF109K01779;33.0601;31-Dec-2026
 
 Invesco Mutual Fund
 153047;Invesco India Multi Asset Allocation Fund;Direct Plan;Growth;INF205KA1AC1;;12.53;31-Dec-2026
@@ -9396,6 +9767,16 @@ Mirae Asset Mutual Fund
 152347;Mirae Asset Multi Asset Allocation Fund;Regular Plan;Growth;INF769K01KW3;;13.602;31-Dec-2026
 152346;Mirae Asset Multi Asset Allocation Fund;Regular Plan;IDCW;INF769K01KX1;INF769K01KY9;13.595;31-Dec-2026
 
+Nippon India Mutual Fund
+148457;Nippon India Multi Asset Allocation Fund;Direct Plan;Growth Option;INF204KB19V4;;26.5078;31-Dec-2026
+148458;Nippon India Multi Asset Allocation Fund;Direct Plan;IDCW Option;INF204KB10W1;INF204KB11W9;24.7032;31-Dec-2026
+148460;Nippon India Multi Asset Allocation Fund;Regular Plan;IDCW Option;INF204KB17V8;INF204KB18V6;22.6183;31-Dec-2026
+148459;Nippon India Multi Asset Allocation Fund;Regular Plan;Growth Option;INF204KB16V0;;24.4153;31-Dec-2026
+
+Samco Mutual Fund
+153092;Samco Multi Asset Allocation Fund;Direct Plan;Growth;INF0K1H01230;;12.20;31-Dec-2026
+153093;Samco Multi Asset Allocation Fund;Regular Plan;Growth;INF0K1H01248;;11.82;31-Dec-2026
+
 Shriram Mutual Fund
 152051;Shriram Multi Asset Allocation Fund;Direct Plan;Growth;INF680P01406;;13.8988;31-Dec-2026
 152052;Shriram Multi Asset Allocation Fund;Regular Plan;Growth;INF680P01414;;13.0927;31-Dec-2026
@@ -9411,6 +9792,12 @@ UTI Mutual Fund
 120761;UTI Multi Asset Allocation Fund;Direct Plan;IDCW;INF789F01VC0;INF789F01VD8;34.1431;31-Dec-2026
 111599;UTI Multi Asset Allocation Fund;Regular Plan;Growth;INF789F01AP6;;77.8372;31-Dec-2026
 111602;UTI Multi Asset Allocation Fund;Regular Plan;IDCW;INF789F01AN1;INF789F01AO9;28.8556;31-Dec-2026
+
+WhiteOak Capital Mutual Fund
+151745;WhiteOak Capital Multi Asset Allocation Fund;Direct Plan;Growth Option;INF03VN01761;;16.653;31-Dec-2026
+154850;WhiteOak Capital Multi Asset Allocation Fund;Direct Plan;IDCW Option;INF03VN01BF6;INF03VN01BG4;16.653;31-Dec-2026
+151746;WhiteOak Capital Multi Asset Allocation Fund;Regular Plan;Growth Option;INF03VN01779;;15.965;31-Dec-2026
+154851;WhiteOak Capital Multi Asset Allocation Fund;Regular Plan;IDCW Option;INF03VN01BH2;INF03VN01BI0;15.965;31-Dec-2026
 
 Open Ended Schemes ( Hybrid Schemes - Arbitrage Fund )
 
@@ -10342,7 +10729,7 @@ UTI Mutual Fund
 
 Zerodha CASE Mutual Fund
 152327;Zerodha CASE Nifty 1D Rate Liquid ETF;Direct Plan;Growth Option;INF0R8F01034;;117.7304;31-Dec-2026
-153811;Zerodha CASE Nifty 8-13 Yr G-Sec ETF;Direct Plan;;INF0R8F01133;;30.3813;31-Dec-2026
+153811;Zerodha CASE Nifty 8-13 Yr G-Sec ETF;;;INF0R8F01133;;30.3813;31-Dec-2026
 
 Open Ended Schemes ( Exchange Traded Funds (ETFs) - Hybrid ETF )
 
@@ -10355,6 +10742,9 @@ Open Ended Schemes ( Exchange Traded Funds (ETFs) - Gold ETF )
 
 360 ONE Mutual Fund
 153357;360 ONE Gold ETF;Direct Plan;GROWTH Option;INF579M01BB5;;119.8459;31-Dec-2026
+
+Angel One Mutual Fund
+153826;ANGEL ONE GOLD ETF;Direct Plan;;INF1J2R01114;;11.4645;31-Dec-2026
 
 Axis Mutual Fund
 113434;Axis Gold ETF;;;INF846K01W80;;102.0086;31-Dec-2026
@@ -10386,11 +10776,17 @@ Nippon India Mutual Fund
 UTI Mutual Fund
 105463;UTI - Gold Exchange Traded Fund;Direct Plan;Growth;INF789F1AUX7;;102.9129;31-Dec-2026
 
+Zerodha CASE Mutual Fund
+152476;Zerodha CASE Gold ETF;Direct Plan;;INF0R8F01042;;19.2526;31-Dec-2026
+
 Open Ended Schemes ( Exchange Traded Funds (ETFs) - Silver ETF )
 
 
 360 ONE Mutual Fund
 153415;360 ONE Silver ETF;Direct Plan;GROWTH Option;INF579M01BC3;;144.0285;31-Dec-2026
+
+Angel One Mutual Fund
+154205;ANGEL ONE SILVER ETF;Direct Plan;;INF1J2R01171;;5.6573;31-Dec-2026
 
 Axis Mutual Fund
 150610;Axis Silver ETF;;;INF846K011K1;;146.3165;31-Dec-2026
@@ -10415,6 +10811,9 @@ quant Mutual Fund
 
 UTI Mutual Fund
 151730;UTI Silver Exchange Traded Fund;Direct Plan;Growth;INF789F1AYK6;;141.6336;31-Dec-2026
+
+Zerodha CASE Mutual Fund
+153413;Zerodha CASE Silver ETF;Direct Plan;;INF0R8F01091;;14.7872;31-Dec-2026
 
 Open Ended Schemes ( Exchange Traded Funds (ETFs) - Other ETF )
 
@@ -10459,9 +10858,49 @@ Open Ended Schemes ( Exchange Traded Funds (ETFs) - ETFs investing overseas )
 
 Mirae Asset Mutual Fund
 149379;Mirae Asset Hang Seng TECH ETF;;;INF769K01HS7;;14.1493;31-Dec-2026
+148927;Mirae Asset NYSE FANG+ ETF;;;INF769K01HF4;;159.1863;31-Dec-2026
+149169;Mirae Asset S&P 500 Top 50 ETF;;;INF769K01HP3;;60.9452;31-Dec-2026
 
 Open Ended Schemes ( Overseas Fund of Funds - Fund of Funds investing overseas )
 
+
+Aditya Birla Sun Life Mutual Fund
+149289;Aditya Birla Sun Life US Equity Passive FOF;Direct Plan;IDCW;INF209KB19C3;INF209KB10D0;21.0594;31-Dec-2026
+149291;Aditya Birla Sun Life US Equity Passive FOF;Direct Plan;GROWTH;INF209KB18C5;;21.0565;31-Dec-2026
+149290;Aditya Birla Sun Life US Equity Passive FOF;Regular Plan;GROWTH;INF209KB15C1;;20.6473;31-Dec-2026
+149292;Aditya Birla Sun Life US Equity Passive FOF;Regular Plan;IDCW;INF209KB16C9;INF209KB17C7;20.6456;31-Dec-2026
+
+Axis Mutual Fund
+148485;Axis Global Equity Alpha Fund of Fund;Direct Plan;Growth Option;INF846K01X06;;24.1022;31-Dec-2026
+148487;Axis Global Equity Alpha Fund of Fund;Direct Plan;IDCW Option;INF846K01X14;INF846K01X22;24.0949;31-Dec-2026
+148486;Axis Global Equity Alpha Fund of Fund;Regular Plan;Growth Option;INF846K01X30;;22.6792;31-Dec-2026
+148488;Axis Global Equity Alpha Fund of Fund;Regular Plan;IDCW Option;INF846K01X48;INF846K01X55;22.6793;31-Dec-2026
+148954;Axis Global Innovation Fund of Fund;Direct Plan;Growth Option;INF846K01Z20;;17.44;31-Dec-2026
+148955;Axis Global Innovation Fund of Fund;Direct Plan;IDCW Option;INF846K01Z38;INF846K01Z46;17.43;31-Dec-2026
+148953;Axis Global Innovation Fund of Fund;Regular Plan;Growth Option;INF846K01Z53;;16.51;31-Dec-2026
+148956;Axis Global Innovation Fund of Fund;Regular Plan;IDCW Option;INF846K01Z61;INF846K01Z79;16.51;31-Dec-2026
+148699;Axis Greater China Equity Fund of Fund;Direct Plan;Growth Option;INF846K01Y39;;10.40;31-Dec-2026
+148700;Axis Greater China Equity Fund of Fund;Direct Plan;IDCW Option;INF846K01Y47;INF846K01Y54;10.39;31-Dec-2026
+148701;Axis Greater China Equity Fund of Fund;Regular Plan;Growth Option;INF846K01Y62;;9.75;31-Dec-2026
+148702;Axis Greater China Equity Fund of Fund;Regular Plan;IDCW Option;INF846K01Y70;INF846K01Y88;9.75;31-Dec-2026
+150751;Axis NASDAQ 100 US Specific Equity Passive FOF;Direct Plan;Growth Option;INF846K012K9;;27.2316;31-Dec-2026
+150749;Axis NASDAQ 100 US Specific Equity Passive FOF;Direct Plan;IDCW Option;INF846K013K7;INF846K014K5;27.2315;31-Dec-2026
+150750;Axis NASDAQ 100 US Specific Equity Passive FOF;Regular Plan;Growth Option;INF846K015K2;;26.8134;31-Dec-2026
+150748;Axis NASDAQ 100 US Specific Equity Passive FOF;Regular Plan;IDCW Option;INF846K016K0;INF846K017K8;26.8132;31-Dec-2026
+152240;Axis US Specific Treasury Dynamic Debt Passive FOF;Direct Plan;Growth Option;INF846K017T9;;11.8652;31-Dec-2026
+152241;Axis US Specific Treasury Dynamic Debt Passive FOF;Direct Plan;IDCW Option;INF846K018T7;INF846K019T5;11.8642;31-Dec-2026
+152239;Axis US Specific Treasury Dynamic Debt Passive FOF;Regular Plan;Growth Option;INF846K013T8;;11.8469;31-Dec-2026
+152238;Axis US Specific Treasury Dynamic Debt Passive FOF;Regular Plan;IDCW Option;INF846K014T6;INF846K016T1;11.8469;31-Dec-2026
+
+HSBC Mutual Fund
+127073;HSBC Asia Pacific (Ex Japan) Dividend Yield Fund;Regular Plan;Growth;INF336L01HC7;;31.3695;31-Dec-2026
+127071;HSBC Asia Pacific (Ex Japan) Dividend Yield Fund;Direct Plan;Growth;INF336L01HF0;;34.1152;31-Dec-2026
+127072;HSBC Asia Pacific (Ex Japan) Dividend Yield Fund;Direct Plan;IDCW;INF336L01HG8;INF336L01HH6;22.1244;31-Dec-2026
+127070;HSBC Asia Pacific (Ex Japan) Dividend Yield Fund;Regular Plan;IDCW;INF336L01HD5;INF336L01HE3;22.0753;31-Dec-2026
+120043;HSBC Global Emerging Markets Fund;Direct Plan;Growth;INF336L01CJ3;;30.6312;31-Dec-2026
+107988;HSBC Global Emerging Markets Fund;Regular Plan;Growth;INF336L01446;;27.7438;31-Dec-2026
+107989;HSBC Global Emerging Markets Fund;Regular Plan;IDCW;INF336L01438;INF336L01420;19.5729;31-Dec-2026
+120044;HSBC Global Emerging Markets Fund;Direct Plan;IDCW;INF336L01CH7;INF336L01CI5;24.15;31-Dec-2026
 
 Invesco Mutual Fund
 148614;Invesco India - Invesco Global Consumer Trends Fund of Fund;Direct Plan;Growth;INF205KA1270;;11.0492;31-Dec-2026
@@ -10476,6 +10915,26 @@ Invesco Mutual Fund
 126352;Invesco India - Invesco Pan European Equity Fund of Fund;Direct Plan;IDCW;INF205K01A32;INF205K01A40;26.9952;31-Dec-2026
 126351;Invesco India - Invesco Pan European Equity Fund of Fund;Regular Plan;Growth;INF205K01ZZ9;;24.7235;31-Dec-2026
 126350;Invesco India - Invesco Pan European Equity Fund of Fund;Regular Plan;IDCW;INF205K01A08;INF205K01A16;24.7173;31-Dec-2026
+
+Kotak Mahindra Mutual Fund
+119779;Kotak Global Emerging Market Overseas Equity Active FOF;Direct Plan;Growth;INF174K01LW4;;35.217;31-Dec-2026
+106442;Kotak Global Emerging Market Overseas Equity Active FOF;Regular Plan;Payout of Income Distribution cum capital withdrawal option;INF174K01DX9;INF174K01DW1;32.204;31-Dec-2026
+119778;Kotak Global Emerging Market Overseas Equity Active FOF;Direct Plan;Payout of Income Distribution cum capital withdrawal option;INF174K01LX2;INF174K01LY0;35.366;31-Dec-2026
+106441;Kotak Global Emerging Market Overseas Equity Active FOF;Regular Plan;Growth;INF174K01DV3;;32.201;31-Dec-2026
+148646;Kotak International REIT Overseas Equity Active FOF;Direct Plan;Growth;INF174KA1FO2;;11.0795;31-Dec-2026
+148649;Kotak International REIT Overseas Equity Active FOF;Direct Plan;Payout of Income Distribution cum capital withdrawal option;INF174KA1FN4;INF174KA1FP9;11.0793;31-Dec-2026
+148645;Kotak International REIT Overseas Equity Active FOF;Regular Plan;Growth;INF174KA1FL8;;10.5114;31-Dec-2026
+148647;Kotak International REIT Overseas Equity Active FOF;Regular Plan;Payout of Income Distribution cum capital withdrawal option;INF174KA1FK0;INF174KA1FM6;10.5115;31-Dec-2026
+154287;Kotak Quality Overseas Equity Active FOF;Direct Plan;Growth;INF174KA1ZI2;;10.938;31-Dec-2026
+154288;Kotak Quality Overseas Equity Active FOF;Direct Plan;IDCW;INF174KA1ZJ0;INF174KA1ZK8;10.938;31-Dec-2026
+154286;Kotak Quality Overseas Equity Active FOF;Regular Plan;Growth;INF174KA1ZL6;;10.882;31-Dec-2026
+154289;Kotak Quality Overseas Equity Active FOF;Regular Plan;IDCW;INF174KA1ZM4;INF174KA1ZN2;10.882;31-Dec-2026
+
+Mirae Asset Mutual Fund
+150595;Mirae Asset Global Electric & Autonomous Vehicles Equity Passive FOF;Direct Plan;Growth;INF769K01IQ9;;12.697;31-Dec-2026
+150594;Mirae Asset Global Electric & Autonomous Vehicles Equity Passive FOF;Regular Plan;Growth;INF769K01IP1;;12.484;31-Dec-2026
+150597;Mirae Asset Global X Artificial Intelligence & Technology ETF Fund of Fund;Direct Plan;Growth;INF769K01IS5;;31.511;31-Dec-2026
+150596;Mirae Asset Global X Artificial Intelligence & Technology ETF Fund of Fund;Regular Plan;Growth;INF769K01IR7;;31.296;31-Dec-2026
 
 Open Ended Schemes ( Fund of Funds Scheme (Domestic) - Fund of Funds Scheme (Domestic) )
 
@@ -10505,10 +10964,30 @@ Axis Mutual Fund
 120472;Axis Gold Fund;Direct Plan;IDCW Option;INF846K01DQ6;INF846K01DR4;38.6994;31-Dec-2026
 115897;Axis Gold Fund;Regular Plan;Growth Option;INF846K01AL3;;35.4077;31-Dec-2026
 115898;Axis Gold Fund;Regular Plan;IDCW Option;INF846K01AM1;INF846K01AN9;35.4518;31-Dec-2026
+147895;Axis Income Plus Arbitrage Omni FOF;Direct Plan;Annual IDCW Option;INF846K01U25;INF846K01U17;14.4548;31-Dec-2026
+147889;Axis Income Plus Arbitrage Omni FOF;Direct Plan;Growth Option;INF846K01U09;;15.9598;31-Dec-2026
+147894;Axis Income Plus Arbitrage Omni FOF;Direct Plan;Half Yearly Dividend Option;INF846K01U74;INF846K01U82;11.5968;31-Dec-2026
+147891;Axis Income Plus Arbitrage Omni FOF;Direct Plan;IDCW Option;INF846K01U90;INF846K01V08;15.9731;31-Dec-2026
+147892;Axis Income Plus Arbitrage Omni FOF;Direct Plan;Monthly IDCW Option;INF846K01U41;INF846K01U33;15.9731;31-Dec-2026
+147893;Axis Income Plus Arbitrage Omni FOF;Direct Plan;Quarterly IDCW Option;INF846K01U66;INF846K01U58;12.1706;31-Dec-2026
+147898;Axis Income Plus Arbitrage Omni FOF;Regular Plan;Annual IDCW Option;INF846K01V32;INF846K01V24;14.1295;31-Dec-2026
+147890;Axis Income Plus Arbitrage Omni FOF;Regular Plan;Growth Option;INF846K01V16;;15.5920;31-Dec-2026
+147897;Axis Income Plus Arbitrage Omni FOF;Regular Plan;Half Yearly IDCW Option;INF846K01V81;INF846K01V99;12.1223;31-Dec-2026
+147888;Axis Income Plus Arbitrage Omni FOF;Regular Plan;IDCW Option;INF846K01W07;INF846K01W15;15.5965;31-Dec-2026
+147896;Axis Income Plus Arbitrage Omni FOF;Regular Plan;Monthly IDCW Option;INF846K01V57;INF846K01V40;15.5911;31-Dec-2026
+147905;Axis Income Plus Arbitrage Omni FOF;Regular Plan;Quarterly IDCW Option;INF846K01V73;INF846K01V65;11.2847;31-Dec-2026
+153924;Axis Income Plus Arbitrage Passive FOF;Direct Plan;Growth Option Option;INF846KA1283;;10.7311;31-Dec-2026
+153925;Axis Income Plus Arbitrage Passive FOF;Direct Plan;IDCW Option;INF846KA1309;INF846KA1325;10.7312;31-Dec-2026
+153927;Axis Income Plus Arbitrage Passive FOF;Regular Plan;Growth Option;INF846KA1275;;10.6931;31-Dec-2026
+153926;Axis Income Plus Arbitrage Passive FOF;Regular Plan;IDCW Option;INF846KA1291;INF846KA1317;10.6891;31-Dec-2026
 149847;Axis Multi Factor Passive FoF;Direct Plan;Growth Option;INF846K011G9;;15.2394;31-Dec-2026
 149846;Axis Multi Factor Passive FoF;Direct Plan;IDCW Option;INF846K012G7;INF846K013G5;15.2391;31-Dec-2026
 149844;Axis Multi Factor Passive FoF;Regular Plan;Growth Option;INF846K014G3;;14.9921;31-Dec-2026
 149845;Axis Multi Factor Passive FoF;Regular Plan;IDCW Option;INF846K015G0;INF846K016G8;14.9930;31-Dec-2026
+153960;Axis Multi-Asset Omni FoF;Direct Plan;Growth Option;INF846KA1366;;10.8462;31-Dec-2026
+153961;Axis Multi-Asset Omni FoF;Direct Plan;IDCW Option;INF846KA1374;INF846KA1382;10.8461;31-Dec-2026
+153963;Axis Multi-Asset Omni FoF;Regular Plan;Growth Option;INF846KA1333;;10.7152;31-Dec-2026
+153962;Axis Multi-Asset Omni FoF;Regular Plan;IDCW Option;INF846KA1341;INF846KA1358;10.7152;31-Dec-2026
 150618;Axis Silver Fund of Fund;Regular Plan;IDCW Option;INF846K019J6;INF846K010K3;24.7719;31-Dec-2026
 150617;Axis Silver Fund of Fund;Regular Plan;Growth Option;INF846K018J8;;24.7728;31-Dec-2026
 150616;Axis Silver Fund of Fund;Direct Plan;IDCW Option;INF846K016J2;INF846K017J0;25.3240;31-Dec-2026
@@ -10535,6 +11014,10 @@ Groww Mutual Fund
 153004;Groww Gold ETF FOF;Direct Plan;Income Distribution cum capital withdrawal;INF666M01IY7;INF666M01IZ4;15.077;31-Dec-2026
 153006;Groww Gold ETF FOF;Regular Plan;Growth;INF666M01JA5;;14.9825;31-Dec-2026
 153005;Groww Gold ETF FOF;Regular Plan;Income Distribution cum capital withdrawal;INF666M01JB3;INF666M01JC1;14.9829;31-Dec-2026
+154028;Groww Multi Asset Omni FOF;Direct Plan;Growth;INF666M01NC3;;10.4885;31-Dec-2026
+154058;Groww Multi Asset Omni FOF;Direct Plan;Income Distribution cum capital withdrawal;INF666M01ND1;INF666M01NE9;10.4885;31-Dec-2026
+154057;Groww Multi Asset Omni FOF;Regular Plan;Growth;INF666M01NF6;;10.3724;31-Dec-2026
+154059;Groww Multi Asset Omni FOF;Regular Plan;Income Distribution cum capital withdrawal;INF666M01NG4;INF666M01NH2;10.3724;31-Dec-2026
 153328;Groww Nifty 200 ETF FOF;Direct Plan;Growth;INF666M01JQ1;;11.7856;31-Dec-2026
 153343;Groww Nifty 200 ETF FOF;Direct Plan;Income Distribution cum capital withdrawal;INF666M01JR9;INF666M01JS7;11.7855;31-Dec-2026
 153342;Groww Nifty 200 ETF FOF;Regular Plan;Growth;INF666M01JT5;;11.6722;31-Dec-2026
@@ -10574,6 +11057,24 @@ HDFC Mutual Fund
 154505;HDFC Nifty Metal ETF FOF;Direct Plan;Growth Option;INF179KC1KS6;;8.585;31-Dec-2026
 154506;HDFC Nifty Metal ETF FOF;Regular Plan;Growth Option;INF179KC1KR8;;8.5641;31-Dec-2026
 
+HSBC Mutual Fund
+129199;HSBC Aggressive Hybrid Active FOF (erstwhile HSBC Managed Solutions India - Growth fund);Regular Plan;IDCW;INF336L01HY1;INF336L01HZ8;30.9701;31-Dec-2026
+129201;HSBC Aggressive Hybrid Active FOF (erstwhile HSBC Managed Solutions India - Growth fund);Direct Plan;IDCW;INF336L01IB7;INF336L01IC5;33.6694;31-Dec-2026
+129065;HSBC Aggressive Hybrid Active FOF (erstwhile HSBC Managed Solutions India - Growth fund);Regular Plan;Growth;INF336L01IA9;;43.8922;31-Dec-2026
+129200;HSBC Aggressive Hybrid Active FOF (erstwhile HSBC Managed Solutions India - Growth fund);Direct Plan;Growth;INF336L01ID3;;46.9846;31-Dec-2026
+154295;HSBC Gold ETF Fund of Fund;Direct Plan;Growth;INF336L01SB6;;8.5061;31-Dec-2026
+154297;HSBC Gold ETF Fund of Fund;Direct Plan;IDCW;INF336L01SD2;INF336L01SC4;8.5061;31-Dec-2026
+154298;HSBC Gold ETF Fund of Fund;Regular Plan;Growth;INF336L01RY0;;8.4816;31-Dec-2026
+154296;HSBC Gold ETF Fund of Fund;Regular Plan;IDCW;INF336L01SA8;INF336L01RZ7;8.4816;31-Dec-2026
+129195;HSBC Income Plus Arbitrage Active FOF (erstwhile HSBC Managed Solution India - Conservative Plan);Regular Plan;Growth;INF336L01IM4;;22.9897;31-Dec-2026
+129197;HSBC Income Plus Arbitrage Active FOF (erstwhile HSBC Managed Solution India - Conservative Plan);Direct Plan;Growth;INF336L01IP7;;24.4946;31-Dec-2026
+129198;HSBC Income Plus Arbitrage Active FOF (erstwhile HSBC Managed Solution India - Conservative Plan);Direct Plan;IDCW;INF336L01IN2;INF336L01IO0;19.5924;31-Dec-2026
+129196;HSBC Income Plus Arbitrage Active FOF (erstwhile HSBC Managed Solution India - Conservative Plan);Regular Plan;IDCW;INF336L01IK8;INF336L01IL6;16.5688;31-Dec-2026
+129191;HSBC Multi Asset Active FOF (erstwhile HSBC Managed Solutions India - Moderate Fund);Regular Plan;Growth;INF336L01IG6;;41.3339;31-Dec-2026
+129193;HSBC Multi Asset Active FOF (erstwhile HSBC Managed Solutions India - Moderate Fund);Direct Plan;Growth;INF336L01IJ0;;44.2557;31-Dec-2026
+129194;HSBC Multi Asset Active FOF (erstwhile HSBC Managed Solutions India - Moderate Fund);Direct Plan;IDCW;INF336L01IH4;INF336L01II2;21.2573;31-Dec-2026
+129192;HSBC Multi Asset Active FOF (erstwhile HSBC Managed Solutions India - Moderate Fund);Regular Plan;IDCW;INF336L01IE1;INF336L01IF8;30.1629;31-Dec-2026
+
 ICICI Prudential Mutual Fund
 154661;ICICI Prudential Dynamic Asset Allocation Passive FOF;;;INF109K1A641;;10.6748;31-Dec-2026
 154662;ICICI Prudential Dynamic Asset Allocation Passive FOF;;;INF109K1A633;;10.6698;31-Dec-2026
@@ -10595,6 +11096,20 @@ Invesco Mutual Fund
 Jio BlackRock Mutual Fund
 154802;JioBlackRock Income Plus Arbitrage Omni FOF;Direct Plan;Growth Option;INF22M001382;;10.1406;31-Dec-2026
 154803;JioBlackRock Income Plus Arbitrage Omni FOF;Regular Plan;Growth Option;INF22M001390;;10.1350;31-Dec-2026
+
+Kotak Mahindra Mutual Fund
+154574;Kotak Diversified Equity All Cap Omni FOF;Direct Plan;Growth;INF174KA1D26;;10.175;31-Dec-2026
+154575;Kotak Diversified Equity All Cap Omni FOF;Direct Plan;IDCW;INF174KA1D34;INF174KA1D42;10.174;31-Dec-2026
+154576;Kotak Diversified Equity All Cap Omni FOF;Regular Plan;Growth;INF174KA1D59;;10.136;31-Dec-2026
+154573;Kotak Diversified Equity All Cap Omni FOF;Regular Plan;IDCW;INF174KA1D67;INF174KA1D75;10.136;31-Dec-2026
+154316;Kotak Multi Asset Active FOF;Direct Plan;Growth;INF174KA1ZO0;;9.955;31-Dec-2026
+154317;Kotak Multi Asset Active FOF;Direct Plan;IDCW;INF174KA1ZP7;INF174KA1ZQ5;9.955;31-Dec-2026
+154319;Kotak Multi Asset Active FOF;Regular Plan;Growth;INF174KA1ZR3;;9.905;31-Dec-2026
+154318;Kotak Multi Asset Active FOF;Regular Plan;IDCW;INF174KA1ZS1;INF174KA1ZT9;9.905;31-Dec-2026
+154730;Kotak Multi Sector Omni FOF;Direct Plan;Growth;INF174KA1F40;;11.039;31-Dec-2026
+154732;Kotak Multi Sector Omni FOF;Direct Plan;IDCW - Dividend Payout & Reinvestment;INF174KA1F57;INF174KA1F65;11.039;31-Dec-2026
+154731;Kotak Multi Sector Omni FOF;Regular Plan;Growth;INF174KA1F73;;11.016;31-Dec-2026
+154733;Kotak Multi Sector Omni FOF;Regular Plan;IDCW - Dividend Payout & Reinvestment;INF174KA1F81;INF174KA1F99;11.016;31-Dec-2026
 
 Mahindra Manulife Mutual Fund
 154007;Mahindra Manulife Income Plus Arbitrage Active FOF;Direct Plan;Growth;INF174V01CU4;;10.5977;31-Dec-2026
@@ -10637,6 +11152,10 @@ Mirae Asset Mutual Fund
 153641;Mirae Asset Income plus Arbitrage Active FOF;Regular Plan;IDCW;INF769K01OX3;INF769K01OW5;10.762;31-Dec-2026
 155019;Mirae Asset MSCI India Capital Markets Select ETF FOF;Regular Plan;Growth;INF769K01SK1;;10.027;31-Dec-2026
 155020;Mirae Asset MSCI India Capital Markets Select ETF FOF;Direct Plan;Growth;INF769K01SL9;;10.028;31-Dec-2026
+153816;Mirae Asset Multi Factor Passive FOF;Direct Plan;Growth;INF769K01PH3;;10.756;31-Dec-2026
+153817;Mirae Asset Multi Factor Passive FOF;Direct Plan;IDCW;INF769K01PJ9;INF769K01PI1;10.754;31-Dec-2026
+153818;Mirae Asset Multi Factor Passive FOF;Regular Plan;Growth;INF769K01PE0;;10.680;31-Dec-2026
+153819;Mirae Asset Multi Factor Passive FOF;Regular Plan;IDCW;INF769K01PG5;INF769K01PF7;10.663;31-Dec-2026
 148574;Mirae Asset Nifty 100 ESG Sector Leaders Fund of Fund;Direct Plan;Growth;INF769K01GQ3;;18.698;31-Dec-2026
 148575;Mirae Asset Nifty 100 ESG Sector Leaders Fund of Fund;Direct Plan;IDCW;INF769K01GP5;INF769K01GR1;18.693;31-Dec-2026
 148576;Mirae Asset Nifty 100 ESG Sector Leaders Fund of Fund;Regular Plan;Growth;INF769K01GN0;;18.293;31-Dec-2026
@@ -10665,6 +11184,10 @@ Mirae Asset Mutual Fund
 152719;Mirae Asset Nifty200 Alpha 30 ETF Fund of Fund;Direct Plan;IDCW;INF769K01LV3;INF769K01LW1;8.766;31-Dec-2026
 152720;Mirae Asset Nifty200 Alpha 30 ETF Fund of Fund;Regular Plan;Growth;INF769K01LR1;;8.660;31-Dec-2026
 152721;Mirae Asset Nifty200 Alpha 30 ETF Fund of Fund;Regular Plan;IDCW;INF769K01LS9;INF769K01LT7;8.653;31-Dec-2026
+148928;Mirae Asset NYSE FANG + ETF Fund of Fund;Direct Plan;Growth;INF769K01HH0;;46.404;31-Dec-2026
+148929;Mirae Asset NYSE FANG + ETF Fund of Fund;Regular Plan;Growth;INF769K01HG2;;45.399;31-Dec-2026
+149170;Mirae Asset S&P 500 Top 50 ETF Fund of Fund;Direct Plan;Growth;INF769K01HR9;;29.876;31-Dec-2026
+149171;Mirae Asset S&P 500 Top 50 ETF Fund of Fund;Regular Plan;Growth;INF769K01HQ1;;29.244;31-Dec-2026
 154279;Mirae Asset Silver ETF FOF;Direct Plan;Growth;INF769K01QS8;;6.595;31-Dec-2026
 154280;Mirae Asset Silver ETF FOF;Direct Plan;IDCW;INF769K01QT6;INF769K01QU4;6.594;31-Dec-2026
 154281;Mirae Asset Silver ETF FOF;Regular Plan;Growth;INF769K01QP4;;6.565;31-Dec-2026
@@ -10675,6 +11198,10 @@ Motilal Oswal Mutual Fund
 154828;Motilal Oswal Multi Asset - Omni Fund of Funds;Direct Plan;IDCW;INF247L01HT0;INF247L01HU8;10.0055;31-Dec-2026
 154830;Motilal Oswal Multi Asset - Omni Fund of Funds;Regular Plan;GROWTH;INF247L01HV6;;9.9889;31-Dec-2026
 154833;Motilal Oswal Multi Asset - Omni Fund of Funds;Regular Plan;IDCW;INF247L01HW4;INF247L01HX2;9.9889;31-Dec-2026
+
+Navi Mutual Fund
+154853;Navi Multi Asset Omni FoF;;Growth;INF959L01HV6;;9.752;31-Dec-2026
+154854;Navi Multi Asset Omni FoF;;Growth;INF959L01HW4;;9.7341;31-Dec-2026
 
 Nippon India Mutual Fund
 154646;Nippon India Income Plus Arbitrage Omni Fund of Fund;Direct Plan;Growth Option;INF204KC1HO0;;10.2027;31-Dec-2026
@@ -10714,6 +11241,18 @@ SBI Mutual Fund
 154758;SBI Nifty200 Value 30 ETF FOF;Regular Plan;Growth;INF200KB1CD9;;10.3706;31-Dec-2026
 154759;SBI Nifty200 Value 30 ETF FOF;Regular Plan;IDCW;INF200KB1CE7;INF200KB1CF4;10.3706;31-Dec-2026
 
+Shriram Mutual Fund
+154727;Shriram Gold ETF Passive FOF;Direct Plan;Growth;INF680P01653;;8.3627;31-Dec-2026
+154726;Shriram Gold ETF Passive FOF;Direct Plan;IDCW;INF680P01679;INF680P01695;8.3628;31-Dec-2026
+154724;Shriram Gold ETF Passive FOF;Regular Plan;Growth;INF680P01661;;8.3517;31-Dec-2026
+154728;Shriram Gold ETF Passive FOF;Regular Plan;IDCW;INF680P01687;INF680P01703;8.3518;31-Dec-2026
+
+Sundaram Mutual Fund
+154123;Sundaram Income Plus Arbitrage Active FoF;Direct Plan;GROWTH;INF903JA1LZ7;;10.5689;31-Dec-2026
+154124;Sundaram Income Plus Arbitrage Active FoF;Direct Plan;IDCW (Income Distribution CUM Capital Withdrawal);INF903JA1MA8;INF903JA1MB6;10.5689;31-Dec-2026
+154127;Sundaram Income Plus Arbitrage Active FoF;Regular Plan;GROWTH;INF903JA1MC4;;10.5411;31-Dec-2026
+154125;Sundaram Income Plus Arbitrage Active FoF;Regular Plan;IDCW (Income Distribution CUM Capital Withdrawal);INF903JA1MD2;INF903JA1ME0;10.5411;31-Dec-2026
+
 Tata Mutual Fund
 154409;Tata Multi Sector Passive FOF;Direct Plan;Growth Option;INF277KA1EV6;;10.3120;31-Dec-2026
 154410;Tata Multi Sector Passive FOF;Direct Plan;IDCW Payout Option;INF277KA1EX2;;10.3120;31-Dec-2026
@@ -10729,6 +11268,10 @@ UTI Mutual Fund
 153441;UTI Income Plus Arbitrage Active Fund of Fund;Regular Plan;Growth;INF789F1AB63;;10.968;31-Dec-2026
 151731;UTI Silver ETF Fund of Fund;Direct Plan;Growth;INF789F1AYL4;;18.8158;31-Dec-2026
 151732;UTI Silver ETF Fund of Fund;Regular Plan;Growth;INF789F1AYM2;;18.5683;31-Dec-2026
+
+WhiteOak Capital Mutual Fund
+154770;WhiteOak Capital Diversified Equity Small Cap Active FOF;Direct Plan;Growth;INF03VN01AN2;;10.269;31-Dec-2026
+154769;WhiteOak Capital Diversified Equity Small Cap Active FOF;Regular Plan;Growth;INF03VN01AO0;;10.247;31-Dec-2026
 
 Zerodha CASE Mutual Fund
 153011;Zerodha CASE Gold ETF FoF;Direct Plan;Growth Option;INF0R8F01083;;16.0148;31-Dec-2026
