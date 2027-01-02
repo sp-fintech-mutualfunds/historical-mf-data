@@ -5047,6 +5047,10 @@ DSP Mutual Fund
 130491;DSP Income Plus Arbitrage Omni FoF;Direct Plan;IDCW;INF740K01Z68;INF740K01Z76;18.7286;01-Jan-2027
 130492;DSP Income Plus Arbitrage Omni FoF;Regular Plan;Growth;INF740K01Z27;;22.6807;01-Jan-2027
 130490;DSP Income Plus Arbitrage Omni FoF;Regular Plan;IDCW;INF740K01Z35;INF740K01Z43;16.7559;01-Jan-2027
+154167;DSP Multi Asset Omni Fund of Funds;Direct Plan;Growth;INF740KA1YE9;;10.3921;01-Jan-2027
+154166;DSP Multi Asset Omni Fund of Funds;Direct Plan;IDCW;INF740KA1YF6;INF740KA1YG4;10.3921;01-Jan-2027
+154165;DSP Multi Asset Omni Fund of Funds;Regular Plan;Growth;INF740KA1YB5;;10.3258;01-Jan-2027
+154168;DSP Multi Asset Omni Fund of Funds;Regular Plan;IDCW;INF740KA1YC3;INF740KA1YD1;10.3258;01-Jan-2027
 153487;DSP Silver ETF Fund of Fund;Direct Plan;Growth;INF740KA1VZ0;;15.2081;01-Jan-2027
 153489;DSP Silver ETF Fund of Fund;Direct Plan;IDCW;INF740KA1WA1;INF740KA1WB9;15.2081;01-Jan-2027
 153486;DSP Silver ETF Fund of Fund;Regular Plan;Growth;INF740KA1VW7;;15.1026;01-Jan-2027
@@ -9597,6 +9601,12 @@ Groww Mutual Fund
 153851;Groww Multi Asset Allocation Fund;Regular Plan;Growth;INF666M01MD3;;10.1706;01-Jan-2027
 153850;Groww Multi Asset Allocation Fund;Regular Plan;Income Distribution cum capital withdrawal;INF666M01ME1;INF666M01MF8;10.1708;01-Jan-2027
 
+HDFC Mutual Fund
+103131;HDFC Multi Asset Allocation Fund;Regular Plan;Growth Option;INF179K01AP0;;75.202;01-Jan-2027
+119131;HDFC Multi Asset Allocation Fund;Direct Plan;Growth Option;INF179K01XW8;;85.19;01-Jan-2027
+103130;HDFC Multi Asset Allocation Fund;Regular Plan;IDCW Option;INF179K01AN5;INF179K01AO3;17.115;01-Jan-2027
+119130;HDFC Multi Asset Allocation Fund;Direct Plan;IDCW Option;INF179K01XU2;INF179K01XV0;21.708;01-Jan-2027
+
 HSBC Mutual Fund
 152380;HSBC Multi Asset Allocation Fund;Direct Plan;Growth;INF336L01RI3;;14.6738;01-Jan-2027
 152381;HSBC Multi Asset Allocation Fund;Direct Plan;IDCW;INF336L01RJ1;INF336L01RK9;14.3028;01-Jan-2027
@@ -9638,6 +9648,12 @@ Mirae Asset Mutual Fund
 152345;Mirae Asset Multi Asset Allocation Fund;Direct Plan;IDCW;INF769K01LA7;INF769K01LB5;14.240;01-Jan-2027
 152347;Mirae Asset Multi Asset Allocation Fund;Regular Plan;Growth;INF769K01KW3;;13.605;01-Jan-2027
 152346;Mirae Asset Multi Asset Allocation Fund;Regular Plan;IDCW;INF769K01KX1;INF769K01KY9;13.598;01-Jan-2027
+
+Nippon India Mutual Fund
+148457;Nippon India Multi Asset Allocation Fund;Direct Plan;Growth Option;INF204KB19V4;;26.4734;01-Jan-2027
+148458;Nippon India Multi Asset Allocation Fund;Direct Plan;IDCW Option;INF204KB10W1;INF204KB11W9;24.6711;01-Jan-2027
+148460;Nippon India Multi Asset Allocation Fund;Regular Plan;IDCW Option;INF204KB17V8;INF204KB18V6;22.5884;01-Jan-2027
+148459;Nippon India Multi Asset Allocation Fund;Regular Plan;Growth Option;INF204KB16V0;;24.3830;01-Jan-2027
 
 Samco Mutual Fund
 153092;Samco Multi Asset Allocation Fund;Direct Plan;Growth;INF0K1H01230;;12.19;01-Jan-2027
@@ -10993,6 +11009,10 @@ Motilal Oswal Mutual Fund
 154828;Motilal Oswal Multi Asset - Omni Fund of Funds;Direct Plan;IDCW;INF247L01HT0;INF247L01HU8;10.0116;01-Jan-2027
 154830;Motilal Oswal Multi Asset - Omni Fund of Funds;Regular Plan;GROWTH;INF247L01HV6;;9.9947;01-Jan-2027
 154833;Motilal Oswal Multi Asset - Omni Fund of Funds;Regular Plan;IDCW;INF247L01HW4;INF247L01HX2;9.9947;01-Jan-2027
+
+Navi Mutual Fund
+154853;Navi Multi Asset Omni FoF;;Growth;INF959L01HV6;;9.7536;01-Jan-2027
+154854;Navi Multi Asset Omni FoF;;Growth;INF959L01HW4;;9.7354;01-Jan-2027
 
 Nippon India Mutual Fund
 154646;Nippon India Income Plus Arbitrage Omni Fund of Fund;Direct Plan;Growth Option;INF204KC1HO0;;10.2002;01-Jan-2027
