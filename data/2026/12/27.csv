@@ -857,10 +857,10 @@ Mirae Asset Mutual Fund
 Shriram Mutual Fund
 153035;Shriram Liquid Fund;Direct Plan;Growth;INF680P01430;;1141.8709;27-Dec-2026
 153036;Shriram Liquid Fund;Regular Plan;Growth;INF680P01448;;1138.5187;27-Dec-2026
-153282;Shriram Liquid Fund;Direct Plan;;;;1113.7468;27-Dec-2026
-153283;Shriram Liquid Fund;Direct Plan;;;;1000;27-Dec-2026
-153280;Shriram Liquid Fund;Direct Plan;;;;1126.5243;27-Dec-2026
-153281;Shriram Liquid Fund;Direct Plan;;;;1000;27-Dec-2026
+153282;Shriram Liquid Fund;Direct Plan;Unclaimed IDCW;;;1113.7468;27-Dec-2026
+153283;Shriram Liquid Fund;Direct Plan;Unclaimed IDCW Stable;;;1000;27-Dec-2026
+153280;Shriram Liquid Fund;Direct Plan;Unclaimed Redemption;;;1126.5243;27-Dec-2026
+153281;Shriram Liquid Fund;Direct Plan;Unclaimed Redemption Stable;;;1000;27-Dec-2026
 
 UTI Mutual Fund
 134427;UTI - Liquid Fund;Direct Plan;Annual IDCW;INF789F1AE45;INF789F1AE52;208.6347;27-Dec-2026
